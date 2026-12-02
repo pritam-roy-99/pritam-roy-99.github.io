@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:02:45+00:00",
+  "generated_at": "2026-12-02T02:13:04+00:00",
   "status": "ok",
   "source_health": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "AcademicJobsOnline",
       "ok": true,
-      "detail": "9/9 category pages; 577 links; 61 postdoctoral leads; 0 detail errors"
+      "detail": "9/9 category pages; 570 links; 60 postdoctoral leads; 0 detail errors"
     },
     {
       "name": "FindAPostDoc",
@@ -20,6 +20,106 @@
     }
   ],
   "items": [
+    {
+      "id": "d1ac08316430c91a08",
+      "title": "Postdoctoral researcher",
+      "institute": "Florida State University, Quantum Computing group in Department of Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33572",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Tallahassee, Florida 32306, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Postdoctoral Position in Quantum Information Science Florida State University, Department of Physics Location: Tallahassee, FL, USA Applications are invited for a postdoctoral position in the Department of Physics at Florida State University, to work with Prof. Yanzhu Chen and Prof. Sheng-Jie Huang. The successful candidate will conduct theoretical research",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "1d976ab53b1a",
+      "first_seen": "2026-12-02",
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "dcca7732dac535be2c",
+      "title": "Postdoctoral Position in Theoretical Particle Physics",
+      "institute": "Sorbonne Université, Laboratoire de Physique Théorique et Hautes Energies (LPTHE)",
+      "url": "https://academicjobsonline.org/ajo/jobs/33564",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "France",
+      "city": "Paris, Ile-de-France 75005, France",
+      "department": "",
+      "topics": "High-Energy Theory",
+      "summary": "Position Description The particle physics and cosmology group of the Laboratoire de Physique Théorique et Hautes Energies (LPTHE) in Paris (Sorbonne U.) offers a 2-year postdoctoral position starting in Fall 2027 to work on QCD and collider phenomenology. The position is funded by the ERC StG BOSON. The successful candidate, in the group under the supervision of Dr. Hua-Sheng S",
+      "deadline": "2027-01-06",
+      "start": null,
+      "status": "candidate",
+      "revision": "f7d6c36af645",
+      "first_seen": "2026-12-02",
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "6ca2c38899bb9cdc4b",
+      "title": "Postdoctoral position in gravitation wave physics",
+      "institute": "University of Chinese Academy of Sciences (UCAS), International Centre for Theoretical Physics Asia-Pacific (ICTP-AP)",
+      "url": "https://academicjobsonline.org/ajo/jobs/33562",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "China",
+      "city": "Beijing, Beijing, China",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description The International Centre for Theoretical Physics-Asia Pacific (ICTP-AP) operates in affiliation with the University of Chinese Academy of Sciences (UCAS), and is under the auspices of UNESCO, in cooperation with the Chinese Academy of Sciences (CAS), the National Science Foundation of China (NSFC) and the Abdus Salam International Centre for Theoretical Phy",
+      "deadline": "2027-03-01",
+      "start": null,
+      "status": "candidate",
+      "revision": "6274d0dc0c6c",
+      "first_seen": "2026-12-02",
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "96ccc315767a5ed71d",
+      "title": "Postdoctoral Scholar",
+      "institute": "University of Chicago, Pritzker School of Molecular Engineering",
+      "url": "https://academicjobsonline.org/ajo/jobs/33559",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Chicago, Illinois 60637, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Postdoctoral Scholar Position in Quantum Materials Position Type: Postdoctoral Scholar Location: University of Chicago, Pritzker School of Molecular Engineering Principal Investigator: Dr. Nadya Mason, PhD Start Date: Flexible About the Unit: The Pritzker School for Molecular Engineering (PME), established in 2011 by the University of Chicago in partnership",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "7f12c617f0ad",
+      "first_seen": "2026-12-02",
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "aaed836ba8a4791027",
+      "title": "Researcher Position",
+      "institute": "KEK, Theory Center, Institute of Particle and Nuclear Studies",
+      "url": "https://academicjobsonline.org/ajo/jobs/33553",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Japan",
+      "city": "Tsukuba, Ibaraki 3050801, Japan",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description The KEK Theory Center invites applications for a postdoctoral research position in the Nojiri Group, under the JST ARiSE (AI to Redesign Scientific Exploration) project \"AI for Mathematics and Physics\" (PI: Koji Hashimoto). The group conducts research in particle physics and astrophysics, with a particular focus on developing AI research infrastructure and",
+      "deadline": "2027-01-15",
+      "start": null,
+      "status": "candidate",
+      "revision": "780cd38995c4",
+      "first_seen": "2026-12-02",
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
     {
       "id": "74e4a72c126e613696",
       "title": "Postdoctoral Researcher",
@@ -38,7 +138,7 @@
       "revision": "8703995b9ae3",
       "first_seen": "2026-11-28",
       "last_changed": "2026-11-28",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "60c840b725106ea8b3",
@@ -50,15 +150,15 @@
       "country": "France",
       "city": "Annecy, Rhone-Alpes 74940, France",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The Laboratoire d’Annecy de Physique théorique (LAPTh Annecy) invites applications for a one-year postdoctoral position to begin in fall 2027. The research will be conducted within the framework of the France-India CEFIPRA project \" Dark Universe and non-standard cosmologies: a multi-frontier approach \". Possible research lines include dark matter in non-st",
       "deadline": "2027-01-08",
       "start": null,
       "status": "candidate",
-      "revision": "0928f9c13ad8",
+      "revision": "b143d428e717",
       "first_seen": "2026-11-28",
-      "last_changed": "2026-11-28",
-      "last_seen": "2026-11-30"
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "5ca58d5e10ecaf74dd",
@@ -78,7 +178,7 @@
       "revision": "fb49fe9d323b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "cbf108bc1916c07013",
@@ -98,7 +198,7 @@
       "revision": "15e1fef1d271",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "6b2e18d3eb8fe87bc6",
@@ -118,7 +218,7 @@
       "revision": "eaa05659b57d",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-29",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "c4ee0704de01efe217",
@@ -138,7 +238,7 @@
       "revision": "d67bc983e8f0",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "2bb67f03615611bc6e",
@@ -158,7 +258,7 @@
       "revision": "43bd0b58173b",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "0fa5a672d4d4b87a63",
@@ -170,15 +270,15 @@
       "country": "United States of America",
       "city": "Chicago, Illinois 60637, United States of America",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The theoretical particle physics groups in the Enrico Fermi Institute at the University of Chicago and the University of Tokyo invite applications for one postdoctoral position focusing on the application of quantum information and quantum metrology to dark matter detection. The appointment will begin on September 1, 2027, or on a later date to be agreed up",
       "deadline": "2026-12-15",
       "start": null,
       "status": "candidate",
-      "revision": "46ddcd0fdce4",
+      "revision": "a869dbbc12c9",
       "first_seen": "2026-11-26",
-      "last_changed": "2026-11-27",
-      "last_seen": "2026-11-30"
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "f4dd850a8f999b2c34",
@@ -198,7 +298,7 @@
       "revision": "46a6761a039f",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "e5e12d5e98aa88fca3",
@@ -218,7 +318,7 @@
       "revision": "ac943f67470a",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "fc0a3b1913c6797f59",
@@ -238,7 +338,7 @@
       "revision": "da8805f09d88",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "a0c82e818f85180a72",
@@ -258,7 +358,7 @@
       "revision": "bf94b42e40a4",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-28",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "ca5d4a6ce0274ea51e",
@@ -278,7 +378,7 @@
       "revision": "e86e3772cb68",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "256d4a98f3be782e56",
@@ -298,7 +398,7 @@
       "revision": "796ce0075073",
       "first_seen": "2026-11-24",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "fa6ee064c3850bb18e",
@@ -318,7 +418,7 @@
       "revision": "ca484ba1b189",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "af01116f67908493cb",
@@ -338,7 +438,7 @@
       "revision": "2be5e2572b9c",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "d5bb53273bf528ce80",
@@ -358,7 +458,7 @@
       "revision": "debf23374ec3",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "8ad41fa63d339f1a6f",
@@ -378,7 +478,7 @@
       "revision": "745738a727fc",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "f1868f9d8008147d6e",
@@ -398,7 +498,7 @@
       "revision": "538f9d01a993",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "4909b5e04469c4e62c",
@@ -418,7 +518,7 @@
       "revision": "70653b63c128",
       "first_seen": "2026-11-21",
       "last_changed": "2026-11-21",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "6baa3e4e73e2eee3f3",
@@ -438,7 +538,7 @@
       "revision": "8d963c918216",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "ef54915b1b3d1c3fb0",
@@ -458,7 +558,7 @@
       "revision": "a4b20fccd114",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "567c90c319090fd2b1",
@@ -470,15 +570,15 @@
       "country": "United States of America",
       "city": "Piscataway, New Jersey 08854, United States of America",
       "department": "",
-      "topics": "Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The New High Energy Theory Center (NHETC) at Rutgers University plans to hire one or more theoretical high energy physics post-doctoral associates with three-year terms beginning September 1, 2027 or after. The theory group faculty members include Tom Banks, Matt Buckley, Emanuel Diaconescu, Daniel Friedan, Sergei Lukyanov, Gregory Moore, and Scott Thomas,",
       "deadline": "2026-12-31",
       "start": null,
       "status": "candidate",
-      "revision": "f8fe8bd54db6",
+      "revision": "f64c82c34f57",
       "first_seen": "2026-11-20",
-      "last_changed": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "345449c29cf8af40f9",
@@ -498,7 +598,7 @@
       "revision": "bbfb93ab6449",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "23dab34209355bfd99",
@@ -518,7 +618,7 @@
       "revision": "62f98c613b9e",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "0f686e90afc74a6870",
@@ -538,7 +638,7 @@
       "revision": "03c226a1ace7",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "894e260866ceb181fe",
@@ -558,7 +658,7 @@
       "revision": "02196a4fad97",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "18db9e9e08f9684ba6",
@@ -578,7 +678,7 @@
       "revision": "5757ecc0f9a4",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "c9cc057d81d0c6af04",
@@ -598,7 +698,7 @@
       "revision": "a46ab5220caa",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "32e8a640f9597d02db",
@@ -618,7 +718,7 @@
       "revision": "566b4be9f726",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "a94516fedbaceb8f9b",
@@ -638,7 +738,7 @@
       "revision": "6a27dd4beff4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "db9e0e9e91b6d473c3",
@@ -658,7 +758,7 @@
       "revision": "ce86c7658779",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "91c0658e2cbb02c3af",
@@ -678,7 +778,7 @@
       "revision": "2990f45e2b5b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "eb673bdc2db2c7e23b",
@@ -698,7 +798,7 @@
       "revision": "41bccc7c8d69",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "75b7d9c4a7db082c3f",
@@ -718,7 +818,7 @@
       "revision": "f7ebb53fe4a3",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "bc2dde77fbe685f991",
@@ -738,7 +838,7 @@
       "revision": "55113b1a677e",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "02926ad51cf0495748",
@@ -758,7 +858,7 @@
       "revision": "1921cafd7158",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "a0c3c1c1c3a4dfb7e6",
@@ -778,7 +878,7 @@
       "revision": "96bc19a21376",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "d24636f99106b5da8b",
@@ -798,7 +898,7 @@
       "revision": "1f62da8839d8",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "6d730db5bcfa513c03",
@@ -818,7 +918,7 @@
       "revision": "0e678adcecb1",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "8226ff8fcee04b5027",
@@ -838,7 +938,7 @@
       "revision": "d5836806d110",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "d1fd41b9a8766410d5",
@@ -858,7 +958,7 @@
       "revision": "48587348195f",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "e72a613781a927bc1b",
@@ -878,7 +978,7 @@
       "revision": "b6c90c9ca65c",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "07041cc77af135cc82",
@@ -898,7 +998,7 @@
       "revision": "ea2133dd9328",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "e5b53c493445b0557c",
@@ -910,15 +1010,15 @@
       "country": "United States of America",
       "city": "Newport News, Virginia 23606, United States of America",
       "department": "",
-      "topics": "Nuclear Physics",
+      "topics": "Nuclear Theory",
       "summary": "Position Description The Theory Center at Jefferson Lab (JLab) invites applications for postdoctoral positions in theoretical nuclear physics starting in fall 2027. These positions are normally for two years, with the possibility of one additional year contingent upon funding and research performance. Applications received by November 29th, 2026 will receive our full considerat",
       "deadline": "2026-11-29",
       "start": null,
       "status": "candidate",
-      "revision": "c61e6f7e64c2",
+      "revision": "52e76285e265",
       "first_seen": "2026-11-18",
-      "last_changed": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "e016fc430afb1c74b5",
@@ -930,15 +1030,15 @@
       "country": "France",
       "city": "Gif sur Yvette, Ile de France 91191, France",
       "department": "",
-      "topics": "Mathematical Physics",
+      "topics": "Physics",
       "summary": "Position Description Expression of interest for JTF-funded postdoc positions in black-hole microstates, numerical relativity and GW phenomenology (Cambridge, Paris-Saclay, Rome Sapienza, Urbana-Champaign) We expect to open several postdoctoral positions within the new international project “The Microscopic Structure of Black Holes” (MicroBH) , recently funded by the John Temple",
       "deadline": "2026-12-15",
       "start": null,
       "status": "candidate",
-      "revision": "122816ca092c",
+      "revision": "2b17666c5b37",
       "first_seen": "2026-11-18",
-      "last_changed": "2026-11-29",
-      "last_seen": "2026-11-30"
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "df3d9ea9c4bfb09cd8",
@@ -958,7 +1058,7 @@
       "revision": "3a9c7c4fda8b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "e35703c50457ff87de",
@@ -978,7 +1078,7 @@
       "revision": "c4702baaa1c4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "98f4a6bc2caf5074db",
@@ -998,7 +1098,7 @@
       "revision": "f48dd2554385",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "e4714f262b659f6ab0",
@@ -1018,7 +1118,7 @@
       "revision": "e135e8a12cc0",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "7e802b44250d84a288",
@@ -1038,7 +1138,7 @@
       "revision": "526a5303198a",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "a984555917ce2c05ee",
@@ -1058,7 +1158,7 @@
       "revision": "e9cb9de7fffd",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "cf8ad090582bbcdb18",
@@ -1078,7 +1178,7 @@
       "revision": "25b13063ca37",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "afa3817f039bb2ab4a",
@@ -1098,7 +1198,7 @@
       "revision": "a157a48cfd55",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-28",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "967834e10399fbdde5",
@@ -1110,15 +1210,15 @@
       "country": "Canada",
       "city": "Sherbrooke, Quebec J1K 2R1, Canada",
       "department": "",
-      "topics": "Physics",
+      "topics": "Quantum Information Science",
       "summary": "Position Description Postdoctoral Positions in Quantum Computing and Artificial Intelligence The research group of Cunlu Zhou at the Université de Sherbrooke (UdeS) invites applications for multiple postdoctoral research positions in quantum computing, quantum algorithms, quantum error correction, quantum learning, and artificial intelligence. Our research develops theoretical",
       "deadline": "2026-12-13",
       "start": null,
       "status": "candidate",
-      "revision": "a56fdfa8a4ea",
+      "revision": "a7f65810a2c3",
       "first_seen": "2026-11-18",
-      "last_changed": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "498ee1bfc6b15cf834",
@@ -1138,7 +1238,7 @@
       "revision": "04a806dcecaf",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "cd4c89d4e0529a2272",
@@ -1158,7 +1258,7 @@
       "revision": "c1c59c85a5ac",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "2d1398f902b7fb2888",
@@ -1178,127 +1278,7 @@
       "revision": "746b6b7aac83",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "f495f37a040290aca6",
-      "title": "Postdoc in quantum algorithms & quantum software",
-      "institute": "University of Southern Denmark, IMADA - Department of Mathematics and Computer Science",
-      "url": "https://academicjobsonline.org/ajo/jobs/33357",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Denmark",
-      "city": "Odense, Odense 5000, Denmark",
-      "department": "",
-      "topics": "Mathematics",
-      "summary": "Position Description The position The Centre for Quantum Mathematics (QM) at the Department of Mathematics and Computer Science, University of Southern Denmark (SDU), seeks outstanding candidates to fill a number of 2-3-year postdotoral positions in quantum algorithms and quantum software. The targeted starting date of the position is 01.08.2027 , or as soon as possible thereaf",
-      "deadline": "2027-01-03",
-      "start": null,
-      "status": "candidate",
-      "revision": "b0e78e97ffbb",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "a8dc691944b2c4c8bd",
-      "title": "Condensed Matter Theory Center Postdoctoral Fellow",
-      "institute": "University of California, Berkeley, Condensed Matter Theory Center",
-      "url": "https://academicjobsonline.org/ajo/jobs/33355",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "Berkeley, California 94720, United States of America",
-      "department": "",
-      "topics": "Condensed Matter Physics",
-      "summary": "Position Description The Department of Physics at the University of California, Berkeley plans to hire one or more Postdoctoral Scholars in the field of theoretical condensed matter physics, including quantum condensed matter theory, statistical physics, many-body physics, and soft matter physics. This postdoctoral position is funded by the Berkeley Condensed Matter Theory Cent",
-      "deadline": "2026-11-19",
-      "start": null,
-      "status": "candidate",
-      "revision": "a6a6b93d8ffa",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-25",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "8efd9fc435abf3ed06",
-      "title": "QUP Postdoctoral Fellows in Experimental Physics",
-      "institute": "KEK, QUP",
-      "url": "https://academicjobsonline.org/ajo/jobs/33354",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Japan",
-      "city": "Tsukuba, Ibaraki 305-0801, Japan",
-      "department": "",
-      "topics": "Nuclear Physics",
-      "summary": "Position Description We are seeking outstanding applicants for several Postdoctoral Fellow positions at QUP in experimental physics. QUP aims to explore new quantum fields and forces and probe physical phenomena with extremely weak couplings, such as light dark matter, axions, and gravitational waves, by pioneering the weak-coupling frontier using cutting-edge quantum sensors a",
-      "deadline": "2026-12-31",
-      "start": null,
-      "status": "candidate",
-      "revision": "0d265498bdd2",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-20",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "b345238c6a3d93c661",
-      "title": "QUP Postdoctoral Fellows in Theoretical Physics",
-      "institute": "KEK, QUP",
-      "url": "https://academicjobsonline.org/ajo/jobs/33352",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Japan",
-      "city": "Tsukuba, Ibaraki 305-0801, Japan",
-      "department": "",
-      "topics": "Astrophysics & Cosmology",
-      "summary": "Position Description We are seeking outstanding applicants for Postdoctoral Fellow positions at QUP in theoretical physics. We are interested in candidates with a strong background in one or more of particle phenomenology, cosmology, astroparticle physics, neutrino physics, quantum sensing for fundamental physics, and quantum ﬁeld theory applications. Preferred candidates will",
-      "deadline": "2026-12-15",
-      "start": null,
-      "status": "candidate",
-      "revision": "febc0fa3b0e2",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-29",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "794d1822ce84f80ebb",
-      "title": "Postdoctoral Fellow",
-      "institute": "Boston University, American & New England Studies Program",
-      "url": "https://academicjobsonline.org/ajo/jobs/33350",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "Boston, Massachusetts 02215, United States of America",
-      "department": "",
-      "topics": "American Studies",
-      "summary": "Position Description The American Studies Program at Boston University seeks a recent Ph.D. in American Studies (preferred), or related interdisciplinary preparation, for the Abbott Lowell Cummings Postdoctoral Fellowship in American Material Culture, with an expected start date of July 1, 2027. This fellowship is a two-year appointment for a scholar with doctorate in hand and",
-      "deadline": "2027-01-09",
-      "start": null,
-      "status": "candidate",
-      "revision": "eb1d8cb69b09",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "bf7a5f5155af3f1f1a",
-      "title": "Postdoctoral Associate-Condensed Matter Theory",
-      "institute": "Rutgers, The State University of New Jersey, Physics and Astronomy",
-      "url": "https://academicjobsonline.org/ajo/jobs/33344",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "New Brunswick, New Jersey 08854, United States of America",
-      "department": "",
-      "topics": "Physics",
-      "summary": "Position Description The Department of Physics and Astronomy at Rutgers University invites applications for a Postdoctoral Researcher position to work with Professor Renyu Hu in exoplanet science. The appointment is expected to begin on or after July 1, 2027. The successful candidate will join a vibrant and rapidly growing research program at the forefront of exoplanet discover",
-      "deadline": "2027-05-31",
-      "start": null,
-      "status": "candidate",
-      "revision": "76e327262006",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "e0f081cbe6947c1255",
@@ -1318,7 +1298,7 @@
       "revision": "29469f0a43ee",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "952d6b337413069d33",
@@ -1338,7 +1318,7 @@
       "revision": "bcc86aab5fff",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "941a92440756e2d982",
@@ -1358,7 +1338,7 @@
       "revision": "838840ab6bb2",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "64d4c8595dbd5cd460",
@@ -1378,7 +1358,7 @@
       "revision": "e65f2f27459b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "c2aee4b57bb77d2fc2",
@@ -1396,6 +1376,126 @@
       "start": null,
       "status": "candidate",
       "revision": "f55863230018",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "f495f37a040290aca6",
+      "title": "Postdoc in quantum algorithms & quantum software",
+      "institute": "University of Southern Denmark, IMADA - Department of Mathematics and Computer Science",
+      "url": "https://academicjobsonline.org/ajo/jobs/33357",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Denmark",
+      "city": "Odense, Odense 5000, Denmark",
+      "department": "",
+      "topics": "Mathematics",
+      "summary": "Position Description The position The Centre for Quantum Mathematics (QM) at the Department of Mathematics and Computer Science, University of Southern Denmark (SDU), seeks outstanding candidates to fill a number of 2-3-year postdotoral positions in quantum algorithms and quantum software. The targeted starting date of the position is 01.08.2027 , or as soon as possible thereaf",
+      "deadline": "2027-01-03",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "b0e78e97ffbb",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "a8dc691944b2c4c8bd",
+      "title": "Condensed Matter Theory Center Postdoctoral Fellow",
+      "institute": "University of California, Berkeley, Condensed Matter Theory Center",
+      "url": "https://academicjobsonline.org/ajo/jobs/33355",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Berkeley, California 94720, United States of America",
+      "department": "",
+      "topics": "Condensed Matter Physics",
+      "summary": "Position Description The Department of Physics at the University of California, Berkeley plans to hire one or more Postdoctoral Scholars in the field of theoretical condensed matter physics, including quantum condensed matter theory, statistical physics, many-body physics, and soft matter physics. This postdoctoral position is funded by the Berkeley Condensed Matter Theory Cent",
+      "deadline": "2026-11-19",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "a6a6b93d8ffa",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-25",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "8efd9fc435abf3ed06",
+      "title": "QUP Postdoctoral Fellows in Experimental Physics",
+      "institute": "KEK, QUP",
+      "url": "https://academicjobsonline.org/ajo/jobs/33354",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Japan",
+      "city": "Tsukuba, Ibaraki 305-0801, Japan",
+      "department": "",
+      "topics": "Nuclear Physics",
+      "summary": "Position Description We are seeking outstanding applicants for several Postdoctoral Fellow positions at QUP in experimental physics. QUP aims to explore new quantum fields and forces and probe physical phenomena with extremely weak couplings, such as light dark matter, axions, and gravitational waves, by pioneering the weak-coupling frontier using cutting-edge quantum sensors a",
+      "deadline": "2026-12-31",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "0d265498bdd2",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-20",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "b345238c6a3d93c661",
+      "title": "QUP Postdoctoral Fellows in Theoretical Physics",
+      "institute": "KEK, QUP",
+      "url": "https://academicjobsonline.org/ajo/jobs/33352",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Japan",
+      "city": "Tsukuba, Ibaraki 305-0801, Japan",
+      "department": "",
+      "topics": "Astrophysics & Cosmology",
+      "summary": "Position Description We are seeking outstanding applicants for Postdoctoral Fellow positions at QUP in theoretical physics. We are interested in candidates with a strong background in one or more of particle phenomenology, cosmology, astroparticle physics, neutrino physics, quantum sensing for fundamental physics, and quantum ﬁeld theory applications. Preferred candidates will",
+      "deadline": "2026-12-15",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "febc0fa3b0e2",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-29",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "794d1822ce84f80ebb",
+      "title": "Postdoctoral Fellow",
+      "institute": "Boston University, American & New England Studies Program",
+      "url": "https://academicjobsonline.org/ajo/jobs/33350",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Boston, Massachusetts 02215, United States of America",
+      "department": "",
+      "topics": "American Studies",
+      "summary": "Position Description The American Studies Program at Boston University seeks a recent Ph.D. in American Studies (preferred), or related interdisciplinary preparation, for the Abbott Lowell Cummings Postdoctoral Fellowship in American Material Culture, with an expected start date of July 1, 2027. This fellowship is a two-year appointment for a scholar with doctorate in hand and",
+      "deadline": "2027-01-09",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "eb1d8cb69b09",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "bf7a5f5155af3f1f1a",
+      "title": "Postdoctoral Associate-Condensed Matter Theory",
+      "institute": "Rutgers, The State University of New Jersey, Physics and Astronomy",
+      "url": "https://academicjobsonline.org/ajo/jobs/33344",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "New Brunswick, New Jersey 08854, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description The Department of Physics and Astronomy at Rutgers University invites applications for a Postdoctoral Researcher position to work with Professor Renyu Hu in exoplanet science. The appointment is expected to begin on or after July 1, 2027. The successful candidate will join a vibrant and rapidly growing research program at the forefront of exoplanet discover",
+      "deadline": "2027-05-31",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "76e327262006",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
       "last_seen": "2026-11-30"
@@ -2241,6 +2341,6 @@
       "last_seen": "2026-11-18"
     }
   ],
-  "candidate_count": 111,
+  "candidate_count": 116,
   "notes": "Discovery only. Follow each original posting to confirm dates, terms, eligibility and status."
 }
