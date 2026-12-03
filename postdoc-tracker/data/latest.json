@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:13:04+00:00",
+  "generated_at": "2026-12-03T07:06:17+00:00",
   "status": "ok",
   "source_health": [
     {
@@ -11,15 +11,115 @@
     {
       "name": "AcademicJobsOnline",
       "ok": true,
-      "detail": "9/9 category pages; 570 links; 60 postdoctoral leads; 0 detail errors"
+      "detail": "9/9 category pages; 568 links; 59 postdoctoral leads; 0 detail errors"
     },
     {
       "name": "FindAPostDoc",
       "ok": true,
-      "detail": "10 available links; 8 role matches; 0 detail errors"
+      "detail": "10 available links; 9 role matches; 0 detail errors"
     }
   ],
   "items": [
+    {
+      "id": "1509be79e99e276935",
+      "title": "Postdoctoral Scholar - Theoretical Particle and Astroparticle Physics",
+      "institute": "Pennsylvania State University, Physics Department",
+      "url": "https://academicjobsonline.org/ajo/jobs/33582",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "University Park, Pennsylvania 16802, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Job Description: The Eberly College of Science, Department of Physics at The Pennsylvania State University is seeking to fill a Postdoctoral Scholar position in Theoretical Particle and Astroparticle Physics to start in the fall of 2027. The postdoc will work on topics broadly related to direct probes of physics beyond the Standard Model, using analytical a",
+      "deadline": "2027-01-01",
+      "start": null,
+      "status": "candidate",
+      "revision": "96349fd1a23e",
+      "first_seen": "2026-12-03",
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "2d5c006134ce9caecd",
+      "title": "Postdoctoral Scholar - Quantum Sensing and Simulation with Solid-state Spin Defects",
+      "institute": "Syracuse University, Institute for Quantum and Information Sciences",
+      "url": "https://academicjobsonline.org/ajo/jobs/33580",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Syracuse, New York 13210, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description The Lee Lab in the Department of Physics at Syracuse University, led by Prof. Wonjae Lee, invites applications for a postdoctoral researcher to develop next-generation quantum sensing and simulation platform using novel color centers in two-dimensional materials. The successful candidate will design and build cutting-edge experiments to investigate the magn",
+      "deadline": "2027-08-31",
+      "start": null,
+      "status": "candidate",
+      "revision": "cbaccbdc2dcb",
+      "first_seen": "2026-12-03",
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "d1771b98054d4b036c",
+      "title": "Postdoctoral Positions in Theoretical Particle Physics and Particle Cosmology",
+      "institute": "Technische Universität München, School of Natural Sciences, Physics Department",
+      "url": "https://academicjobsonline.org/ajo/jobs/33508",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Germany",
+      "city": "Garching, Bavaria 85748, Germany",
+      "department": "",
+      "topics": "Cosmology",
+      "summary": "Position Description The Theoretical High-Energy Particle Physics Group at the Physics Department of the Technical University Munich (TUM) plans to make several appointments (salary scale TvL E13) at the postdoctoral level. The appointments are usually for two years starting in the Fall of 2027. They may be extended subject to funding. We seek candidates with a strong track rec",
+      "deadline": "2027-01-07",
+      "start": null,
+      "status": "candidate",
+      "revision": "506a58b5f29b",
+      "first_seen": "2026-12-03",
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "b5c21cacad731f034c",
+      "title": "Postdoctoral Research Associate/Fellow",
+      "institute": "We use cookies to create a better experience for you",
+      "url": "https://www.findapostdoc.com/search/Job-Details.aspx?jobcode=12759",
+      "source_name": "FindAPostDoc vacancy board",
+      "source_kind": "recruitment_board",
+      "country": "",
+      "city": "",
+      "department": "",
+      "topics": "",
+      "summary": "PostDoc | Job Details - Postdoctoral Research Associate/Fellow at Faculty of Environment, Science and Economy, University of Exeter POSTDOC SEARCH MY SHORTLIST ADVICE ADVERTISE WITH US 0 Our Sites FindAPhD.com PhD projects and research opportunities",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "ed5cdaa7c29a",
+      "first_seen": "2026-12-03",
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "d4718185d3cd0ccd01",
+      "title": "Postdoc (3 years) on numerical simulation of composite hydrogen tanks (Belgium)",
+      "institute": "We use cookies to create a better experience for you",
+      "url": "https://www.findapostdoc.com/search/Job-Details.aspx?jobcode=12757",
+      "source_name": "FindAPostDoc vacancy board",
+      "source_kind": "recruitment_board",
+      "country": "",
+      "city": "",
+      "department": "",
+      "topics": "",
+      "summary": "PostDoc | Job Details - Postdoc (3 years) on numerical simulation of composite hydrogen tanks (Belgium) at Mechanics of Materials and Structures, Ghent University POSTDOC SEARCH MY SHORTLIST ADVICE ADVERTISE WITH US 0 Our Sites FindAPhD.com PhD proje",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "abf06a6fcd99",
+      "first_seen": "2026-12-03",
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
     {
       "id": "d1ac08316430c91a08",
       "title": "Postdoctoral researcher",
@@ -38,7 +138,7 @@
       "revision": "1d976ab53b1a",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "dcca7732dac535be2c",
@@ -58,7 +158,7 @@
       "revision": "f7d6c36af645",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "6ca2c38899bb9cdc4b",
@@ -78,7 +178,7 @@
       "revision": "6274d0dc0c6c",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "96ccc315767a5ed71d",
@@ -98,7 +198,7 @@
       "revision": "7f12c617f0ad",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "aaed836ba8a4791027",
@@ -118,7 +218,7 @@
       "revision": "780cd38995c4",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "74e4a72c126e613696",
@@ -132,13 +232,13 @@
       "department": "",
       "topics": "Quantum Information Science",
       "summary": "Position Description The Quantum Theory Group at the Institute of Quantum Sensing, Zhejiang University, invites applications for two postdoctoral research positions . The group is based on the university’s Yuquan Campus in Hangzhou, China. The group's research interests include quantum metrology and sensing, open quantum systems, quantum measurement and related phenomena, quant",
-      "deadline": "2026-02-28",
+      "deadline": "2027-02-28",
       "start": "2027-04-01",
       "status": "candidate",
-      "revision": "8703995b9ae3",
+      "revision": "6267d3026c45",
       "first_seen": "2026-11-28",
-      "last_changed": "2026-11-28",
-      "last_seen": "2026-12-02"
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "id": "60c840b725106ea8b3",
@@ -158,7 +258,7 @@
       "revision": "b143d428e717",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "5ca58d5e10ecaf74dd",
@@ -178,7 +278,7 @@
       "revision": "fb49fe9d323b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "cbf108bc1916c07013",
@@ -198,7 +298,7 @@
       "revision": "15e1fef1d271",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "6b2e18d3eb8fe87bc6",
@@ -218,7 +318,7 @@
       "revision": "eaa05659b57d",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-29",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "c4ee0704de01efe217",
@@ -238,7 +338,7 @@
       "revision": "d67bc983e8f0",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "2bb67f03615611bc6e",
@@ -258,7 +358,7 @@
       "revision": "43bd0b58173b",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "0fa5a672d4d4b87a63",
@@ -278,7 +378,7 @@
       "revision": "a869dbbc12c9",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "f4dd850a8f999b2c34",
@@ -298,7 +398,7 @@
       "revision": "46a6761a039f",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e5e12d5e98aa88fca3",
@@ -318,7 +418,7 @@
       "revision": "ac943f67470a",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "fc0a3b1913c6797f59",
@@ -338,7 +438,7 @@
       "revision": "da8805f09d88",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a0c82e818f85180a72",
@@ -358,7 +458,7 @@
       "revision": "bf94b42e40a4",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-28",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "ca5d4a6ce0274ea51e",
@@ -378,7 +478,7 @@
       "revision": "e86e3772cb68",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "256d4a98f3be782e56",
@@ -398,7 +498,7 @@
       "revision": "796ce0075073",
       "first_seen": "2026-11-24",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "fa6ee064c3850bb18e",
@@ -418,7 +518,7 @@
       "revision": "ca484ba1b189",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "af01116f67908493cb",
@@ -438,7 +538,7 @@
       "revision": "2be5e2572b9c",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "d5bb53273bf528ce80",
@@ -458,7 +558,7 @@
       "revision": "debf23374ec3",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "8ad41fa63d339f1a6f",
@@ -478,7 +578,7 @@
       "revision": "745738a727fc",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "f1868f9d8008147d6e",
@@ -498,7 +598,7 @@
       "revision": "538f9d01a993",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "4909b5e04469c4e62c",
@@ -518,7 +618,7 @@
       "revision": "70653b63c128",
       "first_seen": "2026-11-21",
       "last_changed": "2026-11-21",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "6baa3e4e73e2eee3f3",
@@ -538,7 +638,7 @@
       "revision": "8d963c918216",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "ef54915b1b3d1c3fb0",
@@ -558,7 +658,7 @@
       "revision": "a4b20fccd114",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "567c90c319090fd2b1",
@@ -578,7 +678,7 @@
       "revision": "f64c82c34f57",
       "first_seen": "2026-11-20",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "345449c29cf8af40f9",
@@ -598,7 +698,7 @@
       "revision": "bbfb93ab6449",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "23dab34209355bfd99",
@@ -618,7 +718,7 @@
       "revision": "62f98c613b9e",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "0f686e90afc74a6870",
@@ -638,7 +738,7 @@
       "revision": "03c226a1ace7",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "894e260866ceb181fe",
@@ -658,7 +758,7 @@
       "revision": "02196a4fad97",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "18db9e9e08f9684ba6",
@@ -678,7 +778,7 @@
       "revision": "5757ecc0f9a4",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "c9cc057d81d0c6af04",
@@ -698,7 +798,7 @@
       "revision": "a46ab5220caa",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "32e8a640f9597d02db",
@@ -718,7 +818,7 @@
       "revision": "566b4be9f726",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a94516fedbaceb8f9b",
@@ -738,7 +838,7 @@
       "revision": "6a27dd4beff4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "db9e0e9e91b6d473c3",
@@ -758,7 +858,7 @@
       "revision": "ce86c7658779",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "91c0658e2cbb02c3af",
@@ -778,7 +878,7 @@
       "revision": "2990f45e2b5b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "eb673bdc2db2c7e23b",
@@ -798,7 +898,7 @@
       "revision": "41bccc7c8d69",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "75b7d9c4a7db082c3f",
@@ -818,7 +918,7 @@
       "revision": "f7ebb53fe4a3",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "bc2dde77fbe685f991",
@@ -838,7 +938,7 @@
       "revision": "55113b1a677e",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "02926ad51cf0495748",
@@ -858,7 +958,7 @@
       "revision": "1921cafd7158",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a0c3c1c1c3a4dfb7e6",
@@ -878,7 +978,7 @@
       "revision": "96bc19a21376",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "d24636f99106b5da8b",
@@ -898,7 +998,7 @@
       "revision": "1f62da8839d8",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "6d730db5bcfa513c03",
@@ -918,7 +1018,7 @@
       "revision": "0e678adcecb1",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "8226ff8fcee04b5027",
@@ -938,7 +1038,7 @@
       "revision": "d5836806d110",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "d1fd41b9a8766410d5",
@@ -958,7 +1058,7 @@
       "revision": "48587348195f",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e72a613781a927bc1b",
@@ -978,7 +1078,7 @@
       "revision": "b6c90c9ca65c",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "07041cc77af135cc82",
@@ -998,7 +1098,7 @@
       "revision": "ea2133dd9328",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e5b53c493445b0557c",
@@ -1018,7 +1118,7 @@
       "revision": "52e76285e265",
       "first_seen": "2026-11-18",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e016fc430afb1c74b5",
@@ -1030,15 +1130,15 @@
       "country": "France",
       "city": "Gif sur Yvette, Ile de France 91191, France",
       "department": "",
-      "topics": "Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description Expression of interest for JTF-funded postdoc positions in black-hole microstates, numerical relativity and GW phenomenology (Cambridge, Paris-Saclay, Rome Sapienza, Urbana-Champaign) We expect to open several postdoctoral positions within the new international project “The Microscopic Structure of Black Holes” (MicroBH) , recently funded by the John Temple",
       "deadline": "2026-12-15",
       "start": null,
       "status": "candidate",
-      "revision": "2b17666c5b37",
+      "revision": "3ac20ac3f35e",
       "first_seen": "2026-11-18",
-      "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df3d9ea9c4bfb09cd8",
@@ -1058,7 +1158,7 @@
       "revision": "3a9c7c4fda8b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e35703c50457ff87de",
@@ -1078,7 +1178,7 @@
       "revision": "c4702baaa1c4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "98f4a6bc2caf5074db",
@@ -1098,7 +1198,7 @@
       "revision": "f48dd2554385",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e4714f262b659f6ab0",
@@ -1118,7 +1218,7 @@
       "revision": "e135e8a12cc0",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "7e802b44250d84a288",
@@ -1138,7 +1238,7 @@
       "revision": "526a5303198a",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a984555917ce2c05ee",
@@ -1158,7 +1258,7 @@
       "revision": "e9cb9de7fffd",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "cf8ad090582bbcdb18",
@@ -1178,7 +1278,7 @@
       "revision": "25b13063ca37",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "afa3817f039bb2ab4a",
@@ -1190,95 +1290,15 @@
       "country": "Switzerland",
       "city": "Lausanne, Vaud CH-1015, Switzerland",
       "department": "",
-      "topics": "Theoretical Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The High Energy Theory (HET) group at the Ecole Polytechnique Federale de Lausanne (EPFL) invites applications for a postdoctoral Research Associate position starting in the fall of 2027, but possibly even earlier. Next fall the HET senior members will consist of three professors (Victor Gorbenko, Joao Penedones and Riccardo Rattazzi) and two staff scientis",
       "deadline": "2026-12-18",
       "start": null,
       "status": "candidate",
-      "revision": "a157a48cfd55",
+      "revision": "b91f98b161cb",
       "first_seen": "2026-11-18",
-      "last_changed": "2026-11-28",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "id": "967834e10399fbdde5",
-      "title": "Postdoctoral Positions in Quantum Computing and Artificial Intelligence",
-      "institute": "Universite de Sherbrooke, Department of Computer Science / Institut quantique",
-      "url": "https://academicjobsonline.org/ajo/jobs/33368",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Canada",
-      "city": "Sherbrooke, Quebec J1K 2R1, Canada",
-      "department": "",
-      "topics": "Quantum Information Science",
-      "summary": "Position Description Postdoctoral Positions in Quantum Computing and Artificial Intelligence The research group of Cunlu Zhou at the Université de Sherbrooke (UdeS) invites applications for multiple postdoctoral research positions in quantum computing, quantum algorithms, quantum error correction, quantum learning, and artificial intelligence. Our research develops theoretical",
-      "deadline": "2026-12-13",
-      "start": null,
-      "status": "candidate",
-      "revision": "a7f65810a2c3",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "id": "498ee1bfc6b15cf834",
-      "title": "Postdoc in Theoretical Physics — UNC Chapel Hill and Joint Positions",
-      "institute": "University of North Carolina at Chapel Hill, Department of Physics and Astronomy",
-      "url": "https://academicjobsonline.org/ajo/jobs/33360",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "Chapel Hill, North Carolina 27599, United States of America",
-      "department": "",
-      "topics": "High-Energy Theory",
-      "summary": "Position Description The Department of Physics and Astronomy at the University of North Carolina at Chapel Hill invites applications for postdoctoral research positions in theoretical physics, broadly defined to include particle physics, cosmology, quantum gravity, string theory, gravitational physics, and related areas. The position is expected to begin in Fall 2027. The succe",
-      "deadline": "2026-12-15",
-      "start": null,
-      "status": "candidate",
-      "revision": "04a806dcecaf",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "id": "cd4c89d4e0529a2272",
-      "title": "Postdoctoral Fellow",
-      "institute": "Center for Astrophysics",
-      "url": "https://academicjobsonline.org/ajo/jobs/33359",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "Cambridge, Massachusetts 02138, United States of America",
-      "department": "",
-      "topics": "Astrophysics",
-      "summary": "Position Description 2027 Postdoctoral Appointment in Time-Domain Astrophysics and/or Instrumentation The Center for Astrophysics | Harvard & Smithsonian (CfA) invites applications for a postdoctoral appointment with Dr. Danielle Frostig at the Smithsonian Astrophysical Observatory (SAO). The postdoc will build a research program in time-domain astrophysics and/or astronomical",
-      "deadline": "2027-02-01",
-      "start": null,
-      "status": "candidate",
-      "revision": "c1c59c85a5ac",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "id": "2d1398f902b7fb2888",
-      "title": "Postdoctoral positions in the cosmology group of CBPF, Rio de Janeiro",
-      "institute": "Brazilian Center for Physics Research (CBPF), COSMO",
-      "url": "https://academicjobsonline.org/ajo/jobs/33358",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Brazil",
-      "city": "Rio de Janeiro, Rio de Janeiro 22290-180, Brazil",
-      "department": "",
-      "topics": "Cosmology",
-      "summary": "Position Description We would like to advertise up to three postdoc positions in cosmology to work at Centro Brasileiro de Pesquisas Físicas, in Rio de Janeiro, Brazil. These are positions with up to 3-year duration and a flexible starting date, from Mar to Oct 2027. We invite candidates with experience in the broad area of cosmology to apply. Particular emphasis will be given",
-      "deadline": "2026-12-31",
-      "start": null,
-      "status": "candidate",
-      "revision": "746b6b7aac83",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_changed": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e0f081cbe6947c1255",
@@ -1298,7 +1318,7 @@
       "revision": "29469f0a43ee",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "952d6b337413069d33",
@@ -1318,7 +1338,7 @@
       "revision": "bcc86aab5fff",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "941a92440756e2d982",
@@ -1338,7 +1358,7 @@
       "revision": "838840ab6bb2",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "64d4c8595dbd5cd460",
@@ -1358,6 +1378,86 @@
       "revision": "e65f2f27459b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "967834e10399fbdde5",
+      "title": "Postdoctoral Positions in Quantum Computing and Artificial Intelligence",
+      "institute": "Universite de Sherbrooke, Department of Computer Science / Institut quantique",
+      "url": "https://academicjobsonline.org/ajo/jobs/33368",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Canada",
+      "city": "Sherbrooke, Quebec J1K 2R1, Canada",
+      "department": "",
+      "topics": "Quantum Information Science",
+      "summary": "Position Description Postdoctoral Positions in Quantum Computing and Artificial Intelligence The research group of Cunlu Zhou at the Université de Sherbrooke (UdeS) invites applications for multiple postdoctoral research positions in quantum computing, quantum algorithms, quantum error correction, quantum learning, and artificial intelligence. Our research develops theoretical",
+      "deadline": "2026-12-13",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "a7f65810a2c3",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "498ee1bfc6b15cf834",
+      "title": "Postdoc in Theoretical Physics — UNC Chapel Hill and Joint Positions",
+      "institute": "University of North Carolina at Chapel Hill, Department of Physics and Astronomy",
+      "url": "https://academicjobsonline.org/ajo/jobs/33360",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Chapel Hill, North Carolina 27599, United States of America",
+      "department": "",
+      "topics": "High-Energy Theory",
+      "summary": "Position Description The Department of Physics and Astronomy at the University of North Carolina at Chapel Hill invites applications for postdoctoral research positions in theoretical physics, broadly defined to include particle physics, cosmology, quantum gravity, string theory, gravitational physics, and related areas. The position is expected to begin in Fall 2027. The succe",
+      "deadline": "2026-12-15",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "04a806dcecaf",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "cd4c89d4e0529a2272",
+      "title": "Postdoctoral Fellow",
+      "institute": "Center for Astrophysics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33359",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Cambridge, Massachusetts 02138, United States of America",
+      "department": "",
+      "topics": "Astrophysics",
+      "summary": "Position Description 2027 Postdoctoral Appointment in Time-Domain Astrophysics and/or Instrumentation The Center for Astrophysics | Harvard & Smithsonian (CfA) invites applications for a postdoctoral appointment with Dr. Danielle Frostig at the Smithsonian Astrophysical Observatory (SAO). The postdoc will build a research program in time-domain astrophysics and/or astronomical",
+      "deadline": "2027-02-01",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "c1c59c85a5ac",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "2d1398f902b7fb2888",
+      "title": "Postdoctoral positions in the cosmology group of CBPF, Rio de Janeiro",
+      "institute": "Brazilian Center for Physics Research (CBPF), COSMO",
+      "url": "https://academicjobsonline.org/ajo/jobs/33358",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Brazil",
+      "city": "Rio de Janeiro, Rio de Janeiro 22290-180, Brazil",
+      "department": "",
+      "topics": "Cosmology",
+      "summary": "Position Description We would like to advertise up to three postdoc positions in cosmology to work at Centro Brasileiro de Pesquisas Físicas, in Rio de Janeiro, Brazil. These are positions with up to 3-year duration and a flexible starting date, from Mar to Oct 2027. We invite candidates with experience in the broad area of cosmology to apply. Particular emphasis will be given",
+      "deadline": "2026-12-31",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "746b6b7aac83",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
       "last_seen": "2026-12-02"
     },
     {
@@ -1374,7 +1474,7 @@
       "summary": "PostDoc | Job Details - (Senior) Postdoctoral Research Scientist - AI Integrated Digital Twins at Earlham Institute POSTDOC SEARCH MY SHORTLIST ADVICE ADVERTISE WITH US 0 Our Sites FindAPhD.com PhD projects and research opportunities FindAMasters.com",
       "deadline": null,
       "start": null,
-      "status": "candidate",
+      "status": "not_seen_this_scan",
       "revision": "f55863230018",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
@@ -2341,6 +2441,6 @@
       "last_seen": "2026-11-18"
     }
   ],
-  "candidate_count": 116,
+  "candidate_count": 121,
   "notes": "Discovery only. Follow each original posting to confirm dates, terms, eligibility and status."
 }
