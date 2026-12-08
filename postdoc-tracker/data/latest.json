@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:08:23+00:00",
+  "generated_at": "2026-12-08T18:14:05+00:00",
   "status": "ok",
   "source_health": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "AcademicJobsOnline",
       "ok": true,
-      "detail": "9/9 category pages; 572 links; 60 postdoctoral leads; 0 detail errors"
+      "detail": "9/9 category pages; 575 links; 60 postdoctoral leads; 0 detail errors"
     },
     {
       "name": "FindAPostDoc",
@@ -20,6 +20,46 @@
     }
   ],
   "items": [
+    {
+      "id": "f8854edf6e83cd3d4f",
+      "title": "Postdoc in the MPP Theory Department",
+      "institute": "Max Planck Institute for Physics, Quantum Field Theory",
+      "url": "https://academicjobsonline.org/ajo/jobs/33628",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Germany",
+      "city": "Garching, Bavaria 85748, Germany",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description The Theory Group at the Max Planck Institute for Physics in Garching plans to make appointments at the postdoctoral level starting in Fall 2027. The Theory Group is led by directors Georgi Dvali, Johannes Henn, Dieter Lüst, and Giulia Zanderighi, with staff members and group leaders Arnd Behring, Lasha Berezhiani, Ralph Blumenhagen, Rhorry Gauld, Ulrich Hai",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "c4e3939fcd99",
+      "first_seen": "2026-12-08",
+      "last_changed": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "59f451eb4eee7b85a3",
+      "title": "Several Ph.D. student, Post-doc and junior group leader positions in Antimatter Physics at Universität Düsseldorf and Universität Hannover",
+      "institute": "Universität Düsseldorf, Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33627",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Germany",
+      "city": "Düsseldorf, Nordrhein-Westfalen 40225, Germany",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Heinrich-Heine-Universität Düsseldorf and Leibniz-Universität Hannover In the framework of the ERC Synergy project EHPAS (Extending the Horizons of Precision Antimatter Spectroscopy), several positions are available at Heinrich-Heine-Universität Düsseldorf and Leibniz-Universität Hannover at the earliest possible date: 1) Scientists (m/f/d) in the field of",
+      "deadline": "2027-03-31",
+      "start": null,
+      "status": "candidate",
+      "revision": "4d40ec3447e9",
+      "first_seen": "2026-12-08",
+      "last_changed": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
     {
       "id": "45fda9859470f48f67",
       "title": "Postdoctoral Position in galaxy formation, evolution and dynamics",
@@ -38,7 +78,7 @@
       "revision": "82c615465192",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "17d43f2310f95c108d",
@@ -58,7 +98,7 @@
       "revision": "1ad831862346",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "679e644d16aec26577",
@@ -78,7 +118,7 @@
       "revision": "bb264d07c30e",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "113af35663cf93f65b",
@@ -98,7 +138,7 @@
       "revision": "889d6398c4ad",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "1b2a1b1241f7402a63",
@@ -118,7 +158,7 @@
       "revision": "e8d7c8727868",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "a7aa0e40b2feb76054",
@@ -138,7 +178,7 @@
       "revision": "438f265b40e7",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "9f095b13d44e816fec",
@@ -158,7 +198,7 @@
       "revision": "72f037519f2e",
       "first_seen": "2026-12-06",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "ad363e6912ce2a7c0c",
@@ -178,7 +218,7 @@
       "revision": "7526c35342a3",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "4341bfc3da1cd7289c",
@@ -198,7 +238,7 @@
       "revision": "0dd22ef57522",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "fd82886ae01302f2e7",
@@ -218,7 +258,7 @@
       "revision": "a9d0cd30a2a9",
       "first_seen": "2026-12-04",
       "last_changed": "2026-12-04",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "1509be79e99e276935",
@@ -238,7 +278,7 @@
       "revision": "96349fd1a23e",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "2d5c006134ce9caecd",
@@ -258,7 +298,7 @@
       "revision": "cbaccbdc2dcb",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d1771b98054d4b036c",
@@ -270,15 +310,15 @@
       "country": "Germany",
       "city": "Garching, Bavaria 85748, Germany",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "Cosmology",
       "summary": "Position Description The Theoretical High-Energy Particle Physics Group at the Physics Department of the Technical University Munich (TUM) plans to make several appointments (salary scale TvL E13) at the postdoctoral level. The appointments are usually for two years starting in the Fall of 2027. They may be extended subject to funding. We seek candidates with a strong track rec",
       "deadline": "2027-01-07",
       "start": null,
       "status": "candidate",
-      "revision": "9f98f96f38b6",
+      "revision": "506a58b5f29b",
       "first_seen": "2026-12-03",
-      "last_changed": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_changed": "2026-12-08",
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d4718185d3cd0ccd01",
@@ -298,7 +338,7 @@
       "revision": "abf06a6fcd99",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d1ac08316430c91a08",
@@ -318,7 +358,7 @@
       "revision": "1d976ab53b1a",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "dcca7732dac535be2c",
@@ -338,7 +378,7 @@
       "revision": "f7d6c36af645",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "6ca2c38899bb9cdc4b",
@@ -358,7 +398,7 @@
       "revision": "6274d0dc0c6c",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "96ccc315767a5ed71d",
@@ -378,7 +418,7 @@
       "revision": "7f12c617f0ad",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "aaed836ba8a4791027",
@@ -398,7 +438,7 @@
       "revision": "7241f147131b",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "74e4a72c126e613696",
@@ -418,7 +458,7 @@
       "revision": "6267d3026c45",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "60c840b725106ea8b3",
@@ -438,7 +478,7 @@
       "revision": "0928f9c13ad8",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "5ca58d5e10ecaf74dd",
@@ -458,7 +498,7 @@
       "revision": "fb49fe9d323b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "cbf108bc1916c07013",
@@ -472,13 +512,13 @@
       "department": "",
       "topics": "Physics",
       "summary": "Position Description The International Centre for Theoretical Physics Asia-Pacific (ICTP-AP) in Beijing, in collaboration with the theoretical particle physics group in the Department of Physics at Cornell University, invites applications for one joint postdoctoral position. Applicants should hold a PhD in physics or a closely related field by the start date and have research e",
-      "deadline": "2027-01-10",
+      "deadline": "2027-02-01",
       "start": null,
       "status": "candidate",
-      "revision": "15e1fef1d271",
+      "revision": "831473215eb9",
       "first_seen": "2026-11-27",
-      "last_changed": "2026-11-27",
-      "last_seen": "2026-12-07"
+      "last_changed": "2026-12-08",
+      "last_seen": "2026-12-08"
     },
     {
       "id": "6b2e18d3eb8fe87bc6",
@@ -498,7 +538,7 @@
       "revision": "eaa05659b57d",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "c4ee0704de01efe217",
@@ -518,7 +558,7 @@
       "revision": "e21053ef39b0",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "2bb67f03615611bc6e",
@@ -538,7 +578,7 @@
       "revision": "43bd0b58173b",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "0fa5a672d4d4b87a63",
@@ -558,7 +598,7 @@
       "revision": "46ddcd0fdce4",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "f4dd850a8f999b2c34",
@@ -578,7 +618,7 @@
       "revision": "46a6761a039f",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e5e12d5e98aa88fca3",
@@ -598,7 +638,7 @@
       "revision": "ac943f67470a",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "fc0a3b1913c6797f59",
@@ -618,7 +658,7 @@
       "revision": "da8805f09d88",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "a0c82e818f85180a72",
@@ -638,7 +678,7 @@
       "revision": "bf94b42e40a4",
       "first_seen": "2026-11-25",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "ca5d4a6ce0274ea51e",
@@ -658,7 +698,7 @@
       "revision": "e86e3772cb68",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "256d4a98f3be782e56",
@@ -678,7 +718,7 @@
       "revision": "796ce0075073",
       "first_seen": "2026-11-24",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "fa6ee064c3850bb18e",
@@ -698,7 +738,7 @@
       "revision": "ca484ba1b189",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "af01116f67908493cb",
@@ -718,7 +758,7 @@
       "revision": "2be5e2572b9c",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d5bb53273bf528ce80",
@@ -738,7 +778,7 @@
       "revision": "debf23374ec3",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "8ad41fa63d339f1a6f",
@@ -758,7 +798,7 @@
       "revision": "745738a727fc",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "4909b5e04469c4e62c",
@@ -778,7 +818,7 @@
       "revision": "70653b63c128",
       "first_seen": "2026-11-21",
       "last_changed": "2026-11-21",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "6baa3e4e73e2eee3f3",
@@ -798,7 +838,7 @@
       "revision": "8d963c918216",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "ef54915b1b3d1c3fb0",
@@ -818,7 +858,7 @@
       "revision": "a4b20fccd114",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "567c90c319090fd2b1",
@@ -838,7 +878,7 @@
       "revision": "f8fe8bd54db6",
       "first_seen": "2026-11-20",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "345449c29cf8af40f9",
@@ -858,7 +898,7 @@
       "revision": "bbfb93ab6449",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "23dab34209355bfd99",
@@ -878,7 +918,7 @@
       "revision": "62f98c613b9e",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "0f686e90afc74a6870",
@@ -898,7 +938,7 @@
       "revision": "03c226a1ace7",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "894e260866ceb181fe",
@@ -918,7 +958,7 @@
       "revision": "02196a4fad97",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "18db9e9e08f9684ba6",
@@ -938,7 +978,7 @@
       "revision": "5757ecc0f9a4",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "c9cc057d81d0c6af04",
@@ -958,7 +998,7 @@
       "revision": "a46ab5220caa",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "32e8a640f9597d02db",
@@ -978,7 +1018,7 @@
       "revision": "566b4be9f726",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "a94516fedbaceb8f9b",
@@ -998,7 +1038,7 @@
       "revision": "6a27dd4beff4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "db9e0e9e91b6d473c3",
@@ -1018,7 +1058,7 @@
       "revision": "ce86c7658779",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "91c0658e2cbb02c3af",
@@ -1038,7 +1078,7 @@
       "revision": "2990f45e2b5b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "eb673bdc2db2c7e23b",
@@ -1058,7 +1098,7 @@
       "revision": "41bccc7c8d69",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "75b7d9c4a7db082c3f",
@@ -1078,7 +1118,7 @@
       "revision": "f7ebb53fe4a3",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "bc2dde77fbe685f991",
@@ -1098,7 +1138,7 @@
       "revision": "55113b1a677e",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "02926ad51cf0495748",
@@ -1118,7 +1158,7 @@
       "revision": "1921cafd7158",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "a0c3c1c1c3a4dfb7e6",
@@ -1138,7 +1178,7 @@
       "revision": "96bc19a21376",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d24636f99106b5da8b",
@@ -1158,7 +1198,7 @@
       "revision": "1f62da8839d8",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "6d730db5bcfa513c03",
@@ -1178,7 +1218,7 @@
       "revision": "0e678adcecb1",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "8226ff8fcee04b5027",
@@ -1198,7 +1238,7 @@
       "revision": "d5836806d110",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d1fd41b9a8766410d5",
@@ -1218,7 +1258,7 @@
       "revision": "48587348195f",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e72a613781a927bc1b",
@@ -1238,7 +1278,7 @@
       "revision": "b6c90c9ca65c",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "07041cc77af135cc82",
@@ -1258,7 +1298,7 @@
       "revision": "ea2133dd9328",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e5b53c493445b0557c",
@@ -1278,7 +1318,7 @@
       "revision": "52e76285e265",
       "first_seen": "2026-11-18",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e016fc430afb1c74b5",
@@ -1298,47 +1338,7 @@
       "revision": "2b17666c5b37",
       "first_seen": "2026-11-18",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "df3d9ea9c4bfb09cd8",
-      "title": "Postdoctoral Positions Available in 2027",
-      "institute": "Institute of Theoretical Physics, Chinese Academy of Sciences, Personnel Office",
-      "url": "https://academicjobsonline.org/ajo/jobs/33398",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "China",
-      "city": "Beijing, Beijing 100190, China",
-      "department": "",
-      "topics": "Theoretical Physics",
-      "summary": "Position Description The Institute of Theoretical Physics at the Chinese Academy of Sciences (ITP-CAS) ( https://english.itp.cas.cn ) is calling for application for a few postdoctoral fellow positions in 2027. Research areas include but not limited to: 1) Theoretical particle physics and nuclear physics, 2) Quantum field theory and superstring theory, 3) Gravitational theory, a",
-      "deadline": "2027-02-10",
-      "start": null,
-      "status": "candidate",
-      "revision": "3a9c7c4fda8b",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "e35703c50457ff87de",
-      "title": "Postdoctoral positions in Particle Astrophysics at the Wisconsin IceCube Particle Astrophysics Center",
-      "institute": "University of Wisconsin - Madison, Wisconsin IceCube Particle Astrophysics Center",
-      "url": "https://academicjobsonline.org/ajo/jobs/33396",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "Madison, Wisconsin 53703, United States of America",
-      "department": "",
-      "topics": "Cosmology/Particle Astrophysics",
-      "summary": "Position Description The Wisconsin IceCube Particle Astrophysics Center (WIPAC) at the University of Wisconsin–Madison (UW) invites applications for several postdoctoral scholar positions in particle astrophysics, including the prestigious John Bahcall Fellowship. We welcome applicants in experiment, theory and phenomenology, data analysis, instrumentation, and artificial intel",
-      "deadline": "2027-01-04",
-      "start": null,
-      "status": "candidate",
-      "revision": "c4702baaa1c4",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e0f081cbe6947c1255",
@@ -1358,7 +1358,7 @@
       "revision": "29469f0a43ee",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "952d6b337413069d33",
@@ -1376,6 +1376,46 @@
       "start": null,
       "status": "candidate",
       "revision": "bcc86aab5fff",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "df3d9ea9c4bfb09cd8",
+      "title": "Postdoctoral Positions Available in 2027",
+      "institute": "Institute of Theoretical Physics, Chinese Academy of Sciences, Personnel Office",
+      "url": "https://academicjobsonline.org/ajo/jobs/33398",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "China",
+      "city": "Beijing, Beijing 100190, China",
+      "department": "",
+      "topics": "Theoretical Physics",
+      "summary": "Position Description The Institute of Theoretical Physics at the Chinese Academy of Sciences (ITP-CAS) ( https://english.itp.cas.cn ) is calling for application for a few postdoctoral fellow positions in 2027. Research areas include but not limited to: 1) Theoretical particle physics and nuclear physics, 2) Quantum field theory and superstring theory, 3) Gravitational theory, a",
+      "deadline": "2027-02-10",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "3a9c7c4fda8b",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "e35703c50457ff87de",
+      "title": "Postdoctoral positions in Particle Astrophysics at the Wisconsin IceCube Particle Astrophysics Center",
+      "institute": "University of Wisconsin - Madison, Wisconsin IceCube Particle Astrophysics Center",
+      "url": "https://academicjobsonline.org/ajo/jobs/33396",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Madison, Wisconsin 53703, United States of America",
+      "department": "",
+      "topics": "Cosmology/Particle Astrophysics",
+      "summary": "Position Description The Wisconsin IceCube Particle Astrophysics Center (WIPAC) at the University of Wisconsin–Madison (UW) invites applications for several postdoctoral scholar positions in particle astrophysics, including the prestigious John Bahcall Fellowship. We welcome applicants in experiment, theory and phenomenology, data analysis, instrumentation, and artificial intel",
+      "deadline": "2027-01-04",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "c4702baaa1c4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
       "last_seen": "2026-12-07"
@@ -2641,6 +2681,6 @@
       "last_seen": "2026-11-18"
     }
   ],
-  "candidate_count": 131,
+  "candidate_count": 133,
   "notes": "Discovery only. Follow each original posting to confirm dates, terms, eligibility and status."
 }
