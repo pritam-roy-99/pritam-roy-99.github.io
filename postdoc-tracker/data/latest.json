@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T20:47:40+00:00",
+  "generated_at": "2026-12-10T22:32:17+00:00",
   "status": "ok",
   "source_health": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "AcademicJobsOnline",
       "ok": true,
-      "detail": "9/9 category pages; 579 links; 60 postdoctoral leads; 0 detail errors"
+      "detail": "9/9 category pages; 586 links; 60 postdoctoral leads; 0 detail errors"
     },
     {
       "name": "FindAPostDoc",
@@ -20,6 +20,86 @@
     }
   ],
   "items": [
+    {
+      "id": "74382ca337aed37465",
+      "title": "Postdoctoral Positions in Theoretical Particle Physics: KAIST–University of Chicago Research Collaboration",
+      "institute": "KAIST, Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33651",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "The Republic of",
+      "city": "Daejeon, Daejeon 34141, Korea, The Republic of",
+      "department": "",
+      "topics": "High Energy Physics",
+      "summary": "Position Description The High Energy Theory Group at the Korea Advanced Institute of Science and Technology (KAIST) invites applications for several postdoctoral positions in theoretical particle physics, in close collaboration with the Particle Theory Group at the University of Chicago. These positions are designed to provide a genuinely joint research experience across the tw",
+      "deadline": "2026-12-31",
+      "start": null,
+      "status": "candidate",
+      "revision": "05879baddc89",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "05c54b7610d8b80cde",
+      "title": "Postdoctoral Research Associate",
+      "institute": "Technion - Israel Institute of Technology, Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33650",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Israel",
+      "city": "Haifa, Haifa 32000003, Israel",
+      "department": "",
+      "topics": "Condensed Matter Physics",
+      "summary": "Position Description The Experimental Condensed Matter Physics Group at the Technion, led by Prof. Amit Kanigel, invites applications for a postdoctoral research position in our Angle-Resolved Photoemission Spectroscopy (ARPES) laboratory. Our research focuses on the electronic properties of quantum materials, with particular emphasis on low-dimensional and strongly correlated",
+      "deadline": "2027-01-30",
+      "start": "2027-07-01",
+      "status": "candidate",
+      "revision": "caa4a58d1c4f",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "03465c7303aebdd96b",
+      "title": "Postdoctoral Research Associate",
+      "institute": "Technion - Israel Institute of Technology, Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33649",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Israel",
+      "city": "Haifa, Haifa 32000003, Israel",
+      "department": "",
+      "topics": "Astrophysics & Cosmology",
+      "summary": "Position Description The Astrophysics and Cosmology group at the Technion (Israel Institute of Technology) invites applications for postdoctoral fellowships. The main selection criteria will be outstanding research accomplishments, creativity and potential for future achievements. The positions are for up to three years depending on progress. The starting date is flexible, but",
+      "deadline": "2027-01-31",
+      "start": null,
+      "status": "candidate",
+      "revision": "8d77ad522aa8",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "1b091f749028fad000",
+      "title": "Postdoctoral Researcher (f/m/d)",
+      "institute": "Max Planck Institute for Physics, Quantum Field Theory",
+      "url": "https://academicjobsonline.org/ajo/jobs/33648",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Germany",
+      "city": "Garching, Bavaria 85748, Germany",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description The Max Planck-IAS-NTU Center for Particle Physics, Cosmology and Geometry invites applications for at least one highly motivated Postdoctoral Researcher (f/m/d) to join our team. The Center is an interdisciplinary research hub that brings together particle physics, cosmology and mathematics to address fundamental questions at the intersection of these fiel",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "e44d61f847da",
+      "first_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
     {
       "id": "a9aec4fee71f810925",
       "title": "Postdoctoral Position in Theoretical Particle Physics",
@@ -38,7 +118,7 @@
       "revision": "08699e4a8a86",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "2354027eaf76932adf",
@@ -58,7 +138,7 @@
       "revision": "b4ae9c91a9a1",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "2b6462253e18bb808f",
@@ -78,7 +158,7 @@
       "revision": "1fe46704ee97",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "5587c2872380be7f74",
@@ -98,7 +178,7 @@
       "revision": "5569762ddedd",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "f8854edf6e83cd3d4f",
@@ -118,7 +198,7 @@
       "revision": "c4e3939fcd99",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "59f451eb4eee7b85a3",
@@ -138,7 +218,7 @@
       "revision": "4d40ec3447e9",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "45fda9859470f48f67",
@@ -158,7 +238,7 @@
       "revision": "82c615465192",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "17d43f2310f95c108d",
@@ -178,7 +258,7 @@
       "revision": "1ad831862346",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "679e644d16aec26577",
@@ -190,15 +270,15 @@
       "country": "China",
       "city": "Shanghai, Shanghai 200241, China",
       "department": "",
-      "topics": "Physics",
+      "topics": "Nuclear Physics",
       "summary": "Position Description The lattice QCD group at Shanghai Jiao Tong University (SJTU), hosted by the Particle and Nuclear Division of the Tsung-Dao Lee Institute (TDLI) [ https://tdli.sjtu.edu.cn/ ] and the School of Physics and Astronomy [ https://www.physics.sjtu.edu.cn/ ], invites applications for several postdoctoral research positions in lattice QCD and hadron structure. Appo",
       "deadline": "2027-03-25",
       "start": null,
       "status": "candidate",
-      "revision": "bb264d07c30e",
+      "revision": "09912b0bef08",
       "first_seen": "2026-12-07",
-      "last_changed": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
     },
     {
       "id": "113af35663cf93f65b",
@@ -218,7 +298,7 @@
       "revision": "889d6398c4ad",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "1b2a1b1241f7402a63",
@@ -238,7 +318,7 @@
       "revision": "e8d7c8727868",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "9f095b13d44e816fec",
@@ -258,7 +338,7 @@
       "revision": "72f037519f2e",
       "first_seen": "2026-12-06",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "ad363e6912ce2a7c0c",
@@ -278,7 +358,7 @@
       "revision": "7526c35342a3",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "4341bfc3da1cd7289c",
@@ -298,7 +378,7 @@
       "revision": "0dd22ef57522",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "fd82886ae01302f2e7",
@@ -318,7 +398,7 @@
       "revision": "a9d0cd30a2a9",
       "first_seen": "2026-12-04",
       "last_changed": "2026-12-04",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "1509be79e99e276935",
@@ -338,7 +418,7 @@
       "revision": "96349fd1a23e",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "2d5c006134ce9caecd",
@@ -358,7 +438,7 @@
       "revision": "cbaccbdc2dcb",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "d1771b98054d4b036c",
@@ -370,15 +450,15 @@
       "country": "Germany",
       "city": "Garching, Bavaria 85748, Germany",
       "department": "",
-      "topics": "Cosmology",
+      "topics": "High Energy Physics",
       "summary": "Position Description The Theoretical High-Energy Particle Physics Group at the Physics Department of the Technical University Munich (TUM) plans to make several appointments (salary scale TvL E13) at the postdoctoral level. The appointments are usually for two years starting in the Fall of 2027. They may be extended subject to funding. We seek candidates with a strong track rec",
       "deadline": "2027-01-07",
       "start": null,
       "status": "candidate",
-      "revision": "506a58b5f29b",
+      "revision": "9f98f96f38b6",
       "first_seen": "2026-12-03",
-      "last_changed": "2026-12-08",
-      "last_seen": "2026-12-09"
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
     },
     {
       "id": "d4718185d3cd0ccd01",
@@ -398,7 +478,7 @@
       "revision": "abf06a6fcd99",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "d1ac08316430c91a08",
@@ -418,7 +498,7 @@
       "revision": "1d976ab53b1a",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "dcca7732dac535be2c",
@@ -438,7 +518,7 @@
       "revision": "f7d6c36af645",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "6ca2c38899bb9cdc4b",
@@ -458,7 +538,7 @@
       "revision": "6274d0dc0c6c",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "96ccc315767a5ed71d",
@@ -478,7 +558,7 @@
       "revision": "7f12c617f0ad",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "aaed836ba8a4791027",
@@ -498,7 +578,7 @@
       "revision": "7241f147131b",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "74e4a72c126e613696",
@@ -518,7 +598,7 @@
       "revision": "6267d3026c45",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "60c840b725106ea8b3",
@@ -538,7 +618,7 @@
       "revision": "0928f9c13ad8",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "5ca58d5e10ecaf74dd",
@@ -558,7 +638,7 @@
       "revision": "fb49fe9d323b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "cbf108bc1916c07013",
@@ -578,7 +658,7 @@
       "revision": "831473215eb9",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "6b2e18d3eb8fe87bc6",
@@ -590,15 +670,15 @@
       "country": "Italy",
       "city": "Milan, Milano 20126, Italy",
       "department": "",
-      "topics": "Theoretical Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The Phenomenology group at the University of Milano-Bicocca invites applications for a two-year postdoctoral position in the area of phenomenology of fundamental interactions , expected to start in Fall 2027. The main research interests for this position include higher-order calculations in the QCD and electroweak sectors of the Standard Model and beyond, a",
       "deadline": "2026-12-21",
       "start": null,
       "status": "candidate",
-      "revision": "eaa05659b57d",
+      "revision": "969b36ff3433",
       "first_seen": "2026-11-27",
-      "last_changed": "2026-12-06",
-      "last_seen": "2026-12-09"
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
     },
     {
       "id": "c4ee0704de01efe217",
@@ -618,7 +698,7 @@
       "revision": "d67bc983e8f0",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "2bb67f03615611bc6e",
@@ -638,7 +718,7 @@
       "revision": "43bd0b58173b",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "0fa5a672d4d4b87a63",
@@ -658,7 +738,7 @@
       "revision": "46ddcd0fdce4",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "f4dd850a8f999b2c34",
@@ -678,7 +758,7 @@
       "revision": "46a6761a039f",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "e5e12d5e98aa88fca3",
@@ -698,7 +778,7 @@
       "revision": "ac943f67470a",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "fc0a3b1913c6797f59",
@@ -718,7 +798,7 @@
       "revision": "da8805f09d88",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "a0c82e818f85180a72",
@@ -738,7 +818,7 @@
       "revision": "7ee0defd6548",
       "first_seen": "2026-11-25",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "256d4a98f3be782e56",
@@ -758,7 +838,7 @@
       "revision": "796ce0075073",
       "first_seen": "2026-11-24",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "fa6ee064c3850bb18e",
@@ -778,7 +858,7 @@
       "revision": "ca484ba1b189",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "af01116f67908493cb",
@@ -798,7 +878,7 @@
       "revision": "2be5e2572b9c",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "d5bb53273bf528ce80",
@@ -810,15 +890,15 @@
       "country": "United States of America",
       "city": "Los Angeles, California 90095, United States of America",
       "department": "",
-      "topics": "Nuclear Theory",
-      "summary": "Position Description The High-Energy Nuclear Theory Group at the University of California, Los Angeles (UCLA) invites applications for a postdoctoral fellow position. The position can start as early as spring 2027, but no later than fall 2027. Our group’s research focuses on Quantum Chromodynamics (QCD) theory and phenomenology, broadly defined, with strong connections to the e",
+      "topics": "High Energy Physics",
+      "summary": "Position Description Our group in UCLA's Department of Physics and Astronomy is hiring a postdoctoral fellow in QCD theory and phenomenology . The position can start as early as spring 2027 and no later than fall 2027. We work across quantum chromodynamics (QCD), with close connections to experiments at the LHC, RHIC, and the future Electron–Ion Collider. We are also exploring",
       "deadline": "2026-12-15",
       "start": null,
       "status": "candidate",
-      "revision": "debf23374ec3",
+      "revision": "003696268716",
       "first_seen": "2026-11-23",
-      "last_changed": "2026-11-24",
-      "last_seen": "2026-12-09"
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
     },
     {
       "id": "8ad41fa63d339f1a6f",
@@ -838,7 +918,7 @@
       "revision": "745738a727fc",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "4909b5e04469c4e62c",
@@ -858,7 +938,7 @@
       "revision": "70653b63c128",
       "first_seen": "2026-11-21",
       "last_changed": "2026-11-21",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "6baa3e4e73e2eee3f3",
@@ -878,7 +958,7 @@
       "revision": "8d963c918216",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "ef54915b1b3d1c3fb0",
@@ -898,7 +978,7 @@
       "revision": "a4b20fccd114",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "567c90c319090fd2b1",
@@ -910,15 +990,15 @@
       "country": "United States of America",
       "city": "Piscataway, New Jersey 08854, United States of America",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "Physics",
       "summary": "Position Description The New High Energy Theory Center (NHETC) at Rutgers University plans to hire one or more theoretical high energy physics post-doctoral associates with three-year terms beginning September 1, 2027 or after. The theory group faculty members include Tom Banks, Matt Buckley, Emanuel Diaconescu, Daniel Friedan, Sergei Lukyanov, Gregory Moore, and Scott Thomas,",
       "deadline": "2026-12-31",
       "start": null,
       "status": "candidate",
-      "revision": "1ce9ee93da17",
+      "revision": "f8fe8bd54db6",
       "first_seen": "2026-11-20",
-      "last_changed": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "last_changed": "2026-12-10",
+      "last_seen": "2026-12-10"
     },
     {
       "id": "345449c29cf8af40f9",
@@ -938,7 +1018,7 @@
       "revision": "bbfb93ab6449",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "23dab34209355bfd99",
@@ -958,7 +1038,7 @@
       "revision": "62f98c613b9e",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "0f686e90afc74a6870",
@@ -978,7 +1058,7 @@
       "revision": "03c226a1ace7",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "894e260866ceb181fe",
@@ -998,7 +1078,7 @@
       "revision": "02196a4fad97",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "18db9e9e08f9684ba6",
@@ -1018,7 +1098,7 @@
       "revision": "5757ecc0f9a4",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "c9cc057d81d0c6af04",
@@ -1038,7 +1118,7 @@
       "revision": "a46ab5220caa",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "32e8a640f9597d02db",
@@ -1058,7 +1138,7 @@
       "revision": "566b4be9f726",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "a94516fedbaceb8f9b",
@@ -1078,7 +1158,7 @@
       "revision": "6a27dd4beff4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "db9e0e9e91b6d473c3",
@@ -1098,7 +1178,7 @@
       "revision": "ce86c7658779",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "91c0658e2cbb02c3af",
@@ -1118,7 +1198,7 @@
       "revision": "2990f45e2b5b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "eb673bdc2db2c7e23b",
@@ -1138,7 +1218,7 @@
       "revision": "41bccc7c8d69",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "75b7d9c4a7db082c3f",
@@ -1158,7 +1238,7 @@
       "revision": "f7ebb53fe4a3",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "bc2dde77fbe685f991",
@@ -1178,7 +1258,7 @@
       "revision": "55113b1a677e",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "02926ad51cf0495748",
@@ -1198,7 +1278,7 @@
       "revision": "1921cafd7158",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "a0c3c1c1c3a4dfb7e6",
@@ -1218,7 +1298,7 @@
       "revision": "96bc19a21376",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "d24636f99106b5da8b",
@@ -1238,7 +1318,7 @@
       "revision": "1f62da8839d8",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "6d730db5bcfa513c03",
@@ -1258,87 +1338,7 @@
       "revision": "0e678adcecb1",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
-    },
-    {
-      "id": "8226ff8fcee04b5027",
-      "title": "2027 Max Planck Postdoctoral Research Scientist",
-      "institute": "Columbia University, Department of Physics",
-      "url": "https://academicjobsonline.org/ajo/jobs/33420",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "New York, New York 10027, United States of America",
-      "department": "",
-      "topics": "Physics",
-      "summary": "Position Description Columbia Physics Department invites applications for the 2027 Max Planck Postdoctoral Research Scientist position for outstanding young scientists with research interests in any area of physics pursued at Columbia. The positions are co-sponsored by the New York Max Planck Center for Nonequilibrium Quantum Physics and a Columbia faculty member and come with",
-      "deadline": null,
-      "start": null,
-      "status": "candidate",
-      "revision": "d5836806d110",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
-    },
-    {
-      "id": "d1fd41b9a8766410d5",
-      "title": "Post-doc",
-      "institute": "Uppsala University, Department of Physics and Astronomy",
-      "url": "https://academicjobsonline.org/ajo/jobs/33415",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Sweden",
-      "city": "Uppsala, Uppsala Lan 75120, Sweden",
-      "department": "",
-      "topics": "Theoretical Physics",
-      "summary": "Position Description Six or more postdoctoral positions in theoretical physics directed towards formal quantum field theory and/or string theory, at Uppsala University, starting 2027/09/01, or as agreed. The postdoctoral positions are part of several projects and grants funded by the European Research Council (advanced ERC project \"Integrable gauge theories at finite temperatur",
-      "deadline": "2026-12-15",
-      "start": null,
-      "status": "candidate",
-      "revision": "48587348195f",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
-    },
-    {
-      "id": "e72a613781a927bc1b",
-      "title": "Post-doc positions in the Quantum Gravity Group, Institute for Theoretical Sciences, Westlake University",
-      "institute": "Westlake University, Institute for Theoretical Sciences",
-      "url": "https://academicjobsonline.org/ajo/jobs/33413",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "China",
-      "city": "Hangzhou, Zhejiang 310030, China",
-      "department": "",
-      "topics": "Physics",
-      "summary": "Position Description Group Introduction The Quantum Gravity Group at the Institute for Theoretical Sciences, Westlake University, focuses on fundamental problems in quantum gravity and related areas of theoretical physics. Our research interests include loop quantum gravity (LQG) and spinfoam models, gravitational path integrals, nonperturbative renormalization group approaches",
-      "deadline": null,
-      "start": null,
-      "status": "candidate",
-      "revision": "b6c90c9ca65c",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
-    },
-    {
-      "id": "07041cc77af135cc82",
-      "title": "Postdoctoral position at Mani L. Bhaumik Institute",
-      "institute": "University of California, Los Angeles, Mani L. Bhaumik Institute for Theoretical Physics",
-      "url": "https://academicjobsonline.org/ajo/jobs/33412",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "Los Angeles, California 90095, United States of America",
-      "department": "",
-      "topics": "Theoretical Physics",
-      "summary": "Position Description he Mani L. Bhaumik Institute for Theoretical Physics at the Department of Physics and Astronomy at the University of California Los Angeles invites applications for several postdoctoral research associate positions starting in the fall of 2027. The positions are for three years (subject to the availability of funding). Mani L. Bhaumik Prize Postdoc Fellowsh",
-      "deadline": "2026-12-10",
-      "start": null,
-      "status": "candidate",
-      "revision": "ea2133dd9328",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "e0f081cbe6947c1255",
@@ -1358,7 +1358,7 @@
       "revision": "29469f0a43ee",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "id": "952d6b337413069d33",
@@ -1376,6 +1376,86 @@
       "start": null,
       "status": "candidate",
       "revision": "bcc86aab5fff",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "8226ff8fcee04b5027",
+      "title": "2027 Max Planck Postdoctoral Research Scientist",
+      "institute": "Columbia University, Department of Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33420",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "New York, New York 10027, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Columbia Physics Department invites applications for the 2027 Max Planck Postdoctoral Research Scientist position for outstanding young scientists with research interests in any area of physics pursued at Columbia. The positions are co-sponsored by the New York Max Planck Center for Nonequilibrium Quantum Physics and a Columbia faculty member and come with",
+      "deadline": null,
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "d5836806d110",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "id": "d1fd41b9a8766410d5",
+      "title": "Post-doc",
+      "institute": "Uppsala University, Department of Physics and Astronomy",
+      "url": "https://academicjobsonline.org/ajo/jobs/33415",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Sweden",
+      "city": "Uppsala, Uppsala Lan 75120, Sweden",
+      "department": "",
+      "topics": "Theoretical Physics",
+      "summary": "Position Description Six or more postdoctoral positions in theoretical physics directed towards formal quantum field theory and/or string theory, at Uppsala University, starting 2027/09/01, or as agreed. The postdoctoral positions are part of several projects and grants funded by the European Research Council (advanced ERC project \"Integrable gauge theories at finite temperatur",
+      "deadline": "2026-12-15",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "48587348195f",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "id": "e72a613781a927bc1b",
+      "title": "Post-doc positions in the Quantum Gravity Group, Institute for Theoretical Sciences, Westlake University",
+      "institute": "Westlake University, Institute for Theoretical Sciences",
+      "url": "https://academicjobsonline.org/ajo/jobs/33413",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "China",
+      "city": "Hangzhou, Zhejiang 310030, China",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Group Introduction The Quantum Gravity Group at the Institute for Theoretical Sciences, Westlake University, focuses on fundamental problems in quantum gravity and related areas of theoretical physics. Our research interests include loop quantum gravity (LQG) and spinfoam models, gravitational path integrals, nonperturbative renormalization group approaches",
+      "deadline": null,
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "b6c90c9ca65c",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "id": "07041cc77af135cc82",
+      "title": "Postdoctoral position at Mani L. Bhaumik Institute",
+      "institute": "University of California, Los Angeles, Mani L. Bhaumik Institute for Theoretical Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33412",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Los Angeles, California 90095, United States of America",
+      "department": "",
+      "topics": "Theoretical Physics",
+      "summary": "Position Description he Mani L. Bhaumik Institute for Theoretical Physics at the Department of Physics and Astronomy at the University of California Los Angeles invites applications for several postdoctoral research associate positions starting in the fall of 2027. The positions are for three years (subject to the availability of funding). Mani L. Bhaumik Prize Postdoc Fellowsh",
+      "deadline": "2026-12-10",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "ea2133dd9328",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
       "last_seen": "2026-12-09"
@@ -2761,6 +2841,6 @@
       "last_seen": "2026-11-18"
     }
   ],
-  "candidate_count": 137,
+  "candidate_count": 141,
   "notes": "Discovery only. Follow each original posting to confirm dates, terms, eligibility and status."
 }
