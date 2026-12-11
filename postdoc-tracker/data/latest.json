@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:32:17+00:00",
+  "generated_at": "2026-12-11T23:21:46+00:00",
   "status": "ok",
   "source_health": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "AcademicJobsOnline",
       "ok": true,
-      "detail": "9/9 category pages; 586 links; 60 postdoctoral leads; 0 detail errors"
+      "detail": "9/9 category pages; 589 links; 62 postdoctoral leads; 0 detail errors"
     },
     {
       "name": "FindAPostDoc",
@@ -20,6 +20,66 @@
     }
   ],
   "items": [
+    {
+      "id": "4fac90aedcb5e0678d",
+      "title": "Postdoctoral Fellow",
+      "institute": "Center for Astrophysics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33661",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Cambridge, Massachusetts 02138, United States of America",
+      "department": "",
+      "topics": "Astrophysics",
+      "summary": "Position Description 2027 Postdoctoral Appointment in High-Dispersion Coronagraphy at Magellan Institution: Center for Astrophysics | Harvard & Smithsonian (CfA), Smithsonian Astrophysical Observatory (SAO), Optical and Infrared Astronomy Division Positions: 1 Work arrangement: In person, Cambridge, MA Overview The Center for Astrophysics | Harvard & Smithsonian (CfA) invites a",
+      "deadline": "2027-02-01",
+      "start": null,
+      "status": "candidate",
+      "revision": "073c39831ce0",
+      "first_seen": "2026-12-11",
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "69f39ba68a152fca22",
+      "title": "Postdoctoral Position in Nonequilibrium Quantum Matter — ISTA",
+      "institute": "Institute of Science and Technology Austria (ISTA), Academic Affairs",
+      "url": "https://academicjobsonline.org/ajo/jobs/33658",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Austria",
+      "city": "Klosterneuburg, Niederosterreich 3400, Austria",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Applications are invited for a postdoctoral position in the group of Maksym Serbyn at the Institute of Science and Technology Austria (ISTA) in Klosterneuburg, near Vienna. The position is funded by an ERC Consolidator Grant. Areas of particular interest include monitored and open quantum systems, measurement- and feedback-induced phenomena, entangled noneq",
+      "deadline": "2027-02-15",
+      "start": null,
+      "status": "candidate",
+      "revision": "f212fe2be538",
+      "first_seen": "2026-12-11",
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "7a00c1c95bf05ad9ab",
+      "title": "Postdoctoral Associate",
+      "institute": "University of Hawaii at Manoa -- Henning group, Physics and Astronomy -- Henning group (HEP Theory)",
+      "url": "https://academicjobsonline.org/ajo/jobs/33657",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Honolulu, Hawaii 96819, United States of America",
+      "department": "",
+      "topics": "High-Energy Theory",
+      "summary": "Position Description Professor Brian Henning’s group at the University of Hawaiʻi at Mānoa invites applications for a Postdoctoral Associate position in theoretical physics, with an anticipated start date of Fall 2027 (negotiable). The appointment is for two years initially, with the possibility of a third-year extension contingent on performance and funding availability. The p",
+      "deadline": "2027-01-20",
+      "start": null,
+      "status": "candidate",
+      "revision": "fdd1b4e8b084",
+      "first_seen": "2026-12-11",
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
     {
       "id": "74382ca337aed37465",
       "title": "Postdoctoral Positions in Theoretical Particle Physics: KAIST–University of Chicago Research Collaboration",
@@ -30,15 +90,15 @@
       "country": "The Republic of",
       "city": "Daejeon, Daejeon 34141, Korea, The Republic of",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The High Energy Theory Group at the Korea Advanced Institute of Science and Technology (KAIST) invites applications for several postdoctoral positions in theoretical particle physics, in close collaboration with the Particle Theory Group at the University of Chicago. These positions are designed to provide a genuinely joint research experience across the tw",
       "deadline": "2026-12-31",
       "start": null,
       "status": "candidate",
-      "revision": "05879baddc89",
+      "revision": "d5f2bfc17bf5",
       "first_seen": "2026-12-10",
-      "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "05c54b7610d8b80cde",
@@ -58,7 +118,7 @@
       "revision": "caa4a58d1c4f",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "03465c7303aebdd96b",
@@ -78,7 +138,7 @@
       "revision": "8d77ad522aa8",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "1b091f749028fad000",
@@ -98,7 +158,7 @@
       "revision": "e44d61f847da",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "a9aec4fee71f810925",
@@ -118,7 +178,7 @@
       "revision": "08699e4a8a86",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "2354027eaf76932adf",
@@ -138,7 +198,7 @@
       "revision": "b4ae9c91a9a1",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "2b6462253e18bb808f",
@@ -158,7 +218,7 @@
       "revision": "1fe46704ee97",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "5587c2872380be7f74",
@@ -178,7 +238,7 @@
       "revision": "5569762ddedd",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "f8854edf6e83cd3d4f",
@@ -198,7 +258,7 @@
       "revision": "c4e3939fcd99",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "59f451eb4eee7b85a3",
@@ -218,7 +278,7 @@
       "revision": "4d40ec3447e9",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "45fda9859470f48f67",
@@ -238,7 +298,7 @@
       "revision": "82c615465192",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "17d43f2310f95c108d",
@@ -258,7 +318,7 @@
       "revision": "1ad831862346",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "679e644d16aec26577",
@@ -278,7 +338,7 @@
       "revision": "09912b0bef08",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "113af35663cf93f65b",
@@ -298,7 +358,7 @@
       "revision": "889d6398c4ad",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "1b2a1b1241f7402a63",
@@ -318,7 +378,27 @@
       "revision": "e8d7c8727868",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "a7aa0e40b2feb76054",
+      "title": "Postdoctoral Fellowship in Next-generation Transistors (Organic, Oxide, 2D) & Neuromorphic Applications",
+      "institute": "We use cookies to create a better experience for you",
+      "url": "https://www.findapostdoc.com/search/Job-Details.aspx?jobcode=12628",
+      "source_name": "FindAPostDoc vacancy board",
+      "source_kind": "recruitment_board",
+      "country": "",
+      "city": "",
+      "department": "",
+      "topics": "",
+      "summary": "PostDoc | Job Details - Postdoctoral Fellowship in Next-generation Transistors (Organic, Oxide, 2D) & Neuromorphic Applications at College of Integrated Circuit Science and Engineering, Nanjing University of Posts and Telecommunications (NJUPT) POSTD",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "438f265b40e7",
+      "first_seen": "2026-12-07",
+      "last_changed": "2026-12-07",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "9f095b13d44e816fec",
@@ -338,7 +418,7 @@
       "revision": "72f037519f2e",
       "first_seen": "2026-12-06",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "ad363e6912ce2a7c0c",
@@ -358,7 +438,7 @@
       "revision": "7526c35342a3",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "4341bfc3da1cd7289c",
@@ -378,7 +458,7 @@
       "revision": "0dd22ef57522",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "fd82886ae01302f2e7",
@@ -398,7 +478,7 @@
       "revision": "a9d0cd30a2a9",
       "first_seen": "2026-12-04",
       "last_changed": "2026-12-04",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "1509be79e99e276935",
@@ -418,11 +498,11 @@
       "revision": "96349fd1a23e",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "2d5c006134ce9caecd",
-      "title": "Postdoctoral Scholar - Quantum Sensing and Simulation with Solid-state Spin Defects",
+      "title": "Postdoctoral Scholar - Experimental Quantum Sensing and Simulation with Solid-state Spin Defects",
       "institute": "Syracuse University, Institute for Quantum and Information Sciences",
       "url": "https://academicjobsonline.org/ajo/jobs/33580",
       "source_name": "AcademicJobsOnline institutional postings",
@@ -435,10 +515,10 @@
       "deadline": "2027-08-31",
       "start": null,
       "status": "candidate",
-      "revision": "cbaccbdc2dcb",
+      "revision": "50ddc228853e",
       "first_seen": "2026-12-03",
-      "last_changed": "2026-12-07",
-      "last_seen": "2026-12-10"
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "d1771b98054d4b036c",
@@ -458,7 +538,7 @@
       "revision": "9f98f96f38b6",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "d4718185d3cd0ccd01",
@@ -478,7 +558,7 @@
       "revision": "abf06a6fcd99",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "d1ac08316430c91a08",
@@ -498,7 +578,7 @@
       "revision": "1d976ab53b1a",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "dcca7732dac535be2c",
@@ -518,7 +598,7 @@
       "revision": "f7d6c36af645",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "6ca2c38899bb9cdc4b",
@@ -538,7 +618,7 @@
       "revision": "6274d0dc0c6c",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "96ccc315767a5ed71d",
@@ -558,7 +638,7 @@
       "revision": "7f12c617f0ad",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "aaed836ba8a4791027",
@@ -578,7 +658,7 @@
       "revision": "7241f147131b",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "74e4a72c126e613696",
@@ -598,7 +678,7 @@
       "revision": "6267d3026c45",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "60c840b725106ea8b3",
@@ -610,15 +690,15 @@
       "country": "France",
       "city": "Annecy, Rhone-Alpes 74940, France",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The Laboratoire d’Annecy de Physique théorique (LAPTh Annecy) invites applications for a one-year postdoctoral position to begin in fall 2027. The research will be conducted within the framework of the France-India CEFIPRA project \" Dark Universe and non-standard cosmologies: a multi-frontier approach \". Possible research lines include dark matter in non-st",
       "deadline": "2027-01-08",
       "start": null,
       "status": "candidate",
-      "revision": "0928f9c13ad8",
+      "revision": "b143d428e717",
       "first_seen": "2026-11-28",
-      "last_changed": "2026-12-06",
-      "last_seen": "2026-12-10"
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "5ca58d5e10ecaf74dd",
@@ -638,7 +718,7 @@
       "revision": "fb49fe9d323b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "cbf108bc1916c07013",
@@ -658,7 +738,7 @@
       "revision": "831473215eb9",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "6b2e18d3eb8fe87bc6",
@@ -678,7 +758,7 @@
       "revision": "969b36ff3433",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "c4ee0704de01efe217",
@@ -698,7 +778,7 @@
       "revision": "d67bc983e8f0",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "2bb67f03615611bc6e",
@@ -718,7 +798,7 @@
       "revision": "43bd0b58173b",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "0fa5a672d4d4b87a63",
@@ -730,15 +810,15 @@
       "country": "United States of America",
       "city": "Chicago, Illinois 60637, United States of America",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "High-Energy Theory",
       "summary": "Position Description The theoretical particle physics groups in the Enrico Fermi Institute at the University of Chicago and the University of Tokyo invite applications for one postdoctoral position focusing on the application of quantum information and quantum metrology to dark matter detection. The appointment will begin on September 1, 2027, or on a later date to be agreed up",
       "deadline": "2026-12-15",
       "start": null,
       "status": "candidate",
-      "revision": "46ddcd0fdce4",
+      "revision": "a869dbbc12c9",
       "first_seen": "2026-11-26",
-      "last_changed": "2026-12-06",
-      "last_seen": "2026-12-10"
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "f4dd850a8f999b2c34",
@@ -758,7 +838,7 @@
       "revision": "46a6761a039f",
       "first_seen": "2026-11-26",
       "last_changed": "2026-11-26",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "e5e12d5e98aa88fca3",
@@ -778,7 +858,7 @@
       "revision": "ac943f67470a",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "fc0a3b1913c6797f59",
@@ -798,7 +878,7 @@
       "revision": "da8805f09d88",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "a0c82e818f85180a72",
@@ -810,15 +890,15 @@
       "country": "Japan",
       "city": "Tsukuba, Ibaraki 3050801, Japan",
       "department": "",
-      "topics": "Physics",
+      "topics": "Computational Science",
       "summary": "Position Description The successful candidate will join the Theory Center of the Institute of Particle and Nuclear Studies (IPNS) at KEK and will pursue the development of lattice QCD simulation codes, their implementation on GPU architectures, and applications of deep learning and/or AI to lattice field theory. Motivated applicants are welcome regardless of prior experience. A",
       "deadline": "2027-01-06",
       "start": null,
       "status": "candidate",
-      "revision": "7ee0defd6548",
+      "revision": "bf94b42e40a4",
       "first_seen": "2026-11-25",
-      "last_changed": "2026-12-09",
-      "last_seen": "2026-12-10"
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "256d4a98f3be782e56",
@@ -838,7 +918,7 @@
       "revision": "796ce0075073",
       "first_seen": "2026-11-24",
       "last_changed": "2026-11-24",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "fa6ee064c3850bb18e",
@@ -858,7 +938,7 @@
       "revision": "ca484ba1b189",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "af01116f67908493cb",
@@ -878,7 +958,7 @@
       "revision": "2be5e2572b9c",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "d5bb53273bf528ce80",
@@ -898,7 +978,7 @@
       "revision": "003696268716",
       "first_seen": "2026-11-23",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "8ad41fa63d339f1a6f",
@@ -918,7 +998,7 @@
       "revision": "745738a727fc",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "4909b5e04469c4e62c",
@@ -938,7 +1018,7 @@
       "revision": "70653b63c128",
       "first_seen": "2026-11-21",
       "last_changed": "2026-11-21",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "6baa3e4e73e2eee3f3",
@@ -958,7 +1038,7 @@
       "revision": "8d963c918216",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "ef54915b1b3d1c3fb0",
@@ -978,7 +1058,7 @@
       "revision": "a4b20fccd114",
       "first_seen": "2026-11-20",
       "last_changed": "2026-11-20",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "567c90c319090fd2b1",
@@ -990,15 +1070,15 @@
       "country": "United States of America",
       "city": "Piscataway, New Jersey 08854, United States of America",
       "department": "",
-      "topics": "Physics",
+      "topics": "High Energy Physics",
       "summary": "Position Description The New High Energy Theory Center (NHETC) at Rutgers University plans to hire one or more theoretical high energy physics post-doctoral associates with three-year terms beginning September 1, 2027 or after. The theory group faculty members include Tom Banks, Matt Buckley, Emanuel Diaconescu, Daniel Friedan, Sergei Lukyanov, Gregory Moore, and Scott Thomas,",
       "deadline": "2026-12-31",
       "start": null,
       "status": "candidate",
-      "revision": "f8fe8bd54db6",
+      "revision": "1ce9ee93da17",
       "first_seen": "2026-11-20",
-      "last_changed": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_changed": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "345449c29cf8af40f9",
@@ -1018,7 +1098,7 @@
       "revision": "bbfb93ab6449",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "23dab34209355bfd99",
@@ -1038,7 +1118,7 @@
       "revision": "62f98c613b9e",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "0f686e90afc74a6870",
@@ -1058,7 +1138,7 @@
       "revision": "03c226a1ace7",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "894e260866ceb181fe",
@@ -1078,27 +1158,7 @@
       "revision": "02196a4fad97",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "id": "18db9e9e08f9684ba6",
-      "title": "Postdoctoral Researcher in AI and HPC Engineering",
-      "institute": "We use cookies to create a better experience for you",
-      "url": "https://www.findapostdoc.com/search/Job-Details.aspx?jobcode=12787",
-      "source_name": "FindAPostDoc vacancy board",
-      "source_kind": "recruitment_board",
-      "country": "",
-      "city": "",
-      "department": "",
-      "topics": "",
-      "summary": "PostDoc | Job Details - Postdoctoral Researcher in AI and HPC Engineering at School of Science and Technology, IE University POSTDOC SEARCH MY SHORTLIST ADVICE ADVERTISE WITH US 0 Our Sites FindAPhD.com PhD projects and research opportunities FindAMa",
-      "deadline": null,
-      "start": null,
-      "status": "candidate",
-      "revision": "5757ecc0f9a4",
-      "first_seen": "2026-11-19",
-      "last_changed": "2026-11-19",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "c9cc057d81d0c6af04",
@@ -1118,7 +1178,7 @@
       "revision": "a46ab5220caa",
       "first_seen": "2026-11-19",
       "last_changed": "2026-11-19",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "32e8a640f9597d02db",
@@ -1138,7 +1198,7 @@
       "revision": "566b4be9f726",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "a94516fedbaceb8f9b",
@@ -1158,7 +1218,7 @@
       "revision": "6a27dd4beff4",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "db9e0e9e91b6d473c3",
@@ -1178,7 +1238,7 @@
       "revision": "ce86c7658779",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "91c0658e2cbb02c3af",
@@ -1198,7 +1258,7 @@
       "revision": "2990f45e2b5b",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "eb673bdc2db2c7e23b",
@@ -1218,7 +1278,7 @@
       "revision": "41bccc7c8d69",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "75b7d9c4a7db082c3f",
@@ -1238,7 +1298,7 @@
       "revision": "f7ebb53fe4a3",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "bc2dde77fbe685f991",
@@ -1258,7 +1318,7 @@
       "revision": "55113b1a677e",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "02926ad51cf0495748",
@@ -1278,7 +1338,7 @@
       "revision": "1921cafd7158",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "a0c3c1c1c3a4dfb7e6",
@@ -1298,7 +1358,7 @@
       "revision": "96bc19a21376",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "d24636f99106b5da8b",
@@ -1318,27 +1378,7 @@
       "revision": "1f62da8839d8",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
-    },
-    {
-      "id": "6d730db5bcfa513c03",
-      "title": "Two Postdoctoral Positions in Theoretical Particle Physics and Cosmology",
-      "institute": "University of Basel, Theoretical particle physics and cosmology",
-      "url": "https://academicjobsonline.org/ajo/jobs/33426",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Switzerland",
-      "city": "Basel, Basel-Stadt 4056, Switzerland",
-      "department": "",
-      "topics": "High Energy Physics",
-      "summary": "Position Description Two Postdoctoral Positions in Theoretical Particle Physics and Cosmology University of Basel, Switzerland The Theoretical Particle Physics and Cosmology group led by Prof. Admir Greljo at the University of Basel invites applications for two postdoctoral research positions starting in Fall 2027. The starting date is flexible. Our group studies fundamental ph",
-      "deadline": "2026-12-30",
-      "start": null,
-      "status": "candidate",
-      "revision": "0e678adcecb1",
-      "first_seen": "2026-11-18",
-      "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "e0f081cbe6947c1255",
@@ -1358,7 +1398,7 @@
       "revision": "29469f0a43ee",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "952d6b337413069d33",
@@ -1376,6 +1416,46 @@
       "start": null,
       "status": "candidate",
       "revision": "bcc86aab5fff",
+      "first_seen": "2026-11-18",
+      "last_changed": "2026-11-18",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "18db9e9e08f9684ba6",
+      "title": "Postdoctoral Researcher in AI and HPC Engineering",
+      "institute": "We use cookies to create a better experience for you",
+      "url": "https://www.findapostdoc.com/search/Job-Details.aspx?jobcode=12787",
+      "source_name": "FindAPostDoc vacancy board",
+      "source_kind": "recruitment_board",
+      "country": "",
+      "city": "",
+      "department": "",
+      "topics": "",
+      "summary": "PostDoc | Job Details - Postdoctoral Researcher in AI and HPC Engineering at School of Science and Technology, IE University POSTDOC SEARCH MY SHORTLIST ADVICE ADVERTISE WITH US 0 Our Sites FindAPhD.com PhD projects and research opportunities FindAMa",
+      "deadline": null,
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "5757ecc0f9a4",
+      "first_seen": "2026-11-19",
+      "last_changed": "2026-11-19",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "6d730db5bcfa513c03",
+      "title": "Two Postdoctoral Positions in Theoretical Particle Physics and Cosmology",
+      "institute": "University of Basel, Theoretical particle physics and cosmology",
+      "url": "https://academicjobsonline.org/ajo/jobs/33426",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Switzerland",
+      "city": "Basel, Basel-Stadt 4056, Switzerland",
+      "department": "",
+      "topics": "High Energy Physics",
+      "summary": "Position Description Two Postdoctoral Positions in Theoretical Particle Physics and Cosmology University of Basel, Switzerland The Theoretical Particle Physics and Cosmology group led by Prof. Admir Greljo at the University of Basel invites applications for two postdoctoral research positions starting in Fall 2027. The starting date is flexible. Our group studies fundamental ph",
+      "deadline": "2026-12-30",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "0e678adcecb1",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
       "last_seen": "2026-12-10"
@@ -1459,26 +1539,6 @@
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
       "last_seen": "2026-12-09"
-    },
-    {
-      "id": "a7aa0e40b2feb76054",
-      "title": "Postdoctoral Fellowship in Next-generation Transistors (Organic, Oxide, 2D) & Neuromorphic Applications",
-      "institute": "We use cookies to create a better experience for you",
-      "url": "https://www.findapostdoc.com/search/Job-Details.aspx?jobcode=12628",
-      "source_name": "FindAPostDoc vacancy board",
-      "source_kind": "recruitment_board",
-      "country": "",
-      "city": "",
-      "department": "",
-      "topics": "",
-      "summary": "PostDoc | Job Details - Postdoctoral Fellowship in Next-generation Transistors (Organic, Oxide, 2D) & Neuromorphic Applications at College of Integrated Circuit Science and Engineering, Nanjing University of Posts and Telecommunications (NJUPT) POSTD",
-      "deadline": null,
-      "start": null,
-      "status": "not_seen_this_scan",
-      "revision": "438f265b40e7",
-      "first_seen": "2026-12-07",
-      "last_changed": "2026-12-07",
-      "last_seen": "2026-12-08"
     },
     {
       "id": "ca5d4a6ce0274ea51e",
@@ -2841,6 +2901,6 @@
       "last_seen": "2026-11-18"
     }
   ],
-  "candidate_count": 141,
+  "candidate_count": 144,
   "notes": "Discovery only. Follow each original posting to confirm dates, terms, eligibility and status."
 }
