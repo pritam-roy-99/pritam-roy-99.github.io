@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:39:28+00:00",
+  "generated_at": "2026-12-24T13:44:57+00:00",
   "status": "ok",
   "source_health": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "AcademicJobsOnline",
       "ok": true,
-      "detail": "9/9 category pages; 581 links; 64 postdoctoral leads; 0 detail errors"
+      "detail": "9/9 category pages; 579 links; 64 postdoctoral leads; 0 detail errors"
     },
     {
       "name": "FindAPostDoc",
@@ -21,8 +21,28 @@
   ],
   "items": [
     {
+      "id": "c30c0c93e9f463d593",
+      "title": "Postdoctoral Research Associate",
+      "institute": "Washington University in St. Louis, Physics Department",
+      "url": "https://academicjobsonline.org/ajo/jobs/33744",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Saint Louis, Missouri 63130, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Applications are invited for a postdoctoral research position in theoretical and computational condensed-matter physics in the research group of Professor Li Yang at Washington University in St. Louis. The primary focus of the position is to investigate magnetism, ferroelectricity, and magnetoelectric coupling in two-dimensional van der Waals materials and",
+      "deadline": "2027-02-28",
+      "start": null,
+      "status": "candidate",
+      "revision": "34315223a065",
+      "first_seen": "2026-12-24",
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
       "id": "9731256968b3c0aeaf",
-      "title": "postdoc in cosmology",
+      "title": "Postdoctoral Position in Cosmology: The Dark Sector Beyond ΛCDM",
       "institute": "Ariel University, Physics",
       "url": "https://academicjobsonline.org/ajo/jobs/33741",
       "source_name": "AcademicJobsOnline institutional postings",
@@ -31,14 +51,14 @@
       "city": "Ariel, HaMerkaz 40700, Israel",
       "department": "",
       "topics": "Physics",
-      "summary": "Position Description POSTDOCTORAL POSITION IN COSMOLOGY (ARIEL UNIVERSITY) POSITION DETAILS Position title: Postdoctoral Position in Cosmology: The Dark Sector Beyond LCDM Position type: Postdoctoral Subject area: Cosmology / Astrophysics / Theoretical physics Location: Department of Physics, Ariel University, Israel Starting date: July 2027 (flexible) Deadline: 15 February 202",
+      "summary": "Position Description Postdoctoral Position in Cosmology: The Dark Sector Beyond ΛCDM Department of Physics, Ariel University, Israel The newly established cosmology group of Dr. Tal Abadi in the Department of Physics at Ariel University invites applications for a postdoctoral position in theoretical and phenomenological cosmology. The preferred start date is July 2027, with som",
       "deadline": "2027-03-31",
       "start": null,
       "status": "candidate",
-      "revision": "9056fbfad211",
+      "revision": "bd0ccb169941",
       "first_seen": "2026-12-23",
-      "last_changed": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "7d97d3515e50ef2b09",
@@ -58,7 +78,7 @@
       "revision": "8b6135790f71",
       "first_seen": "2026-12-23",
       "last_changed": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "43dbd58da118b80213",
@@ -78,7 +98,7 @@
       "revision": "c7d9c5c5fb80",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "36cd41c528ad6c2e94",
@@ -98,7 +118,7 @@
       "revision": "1f65550d249a",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "c74a6803fe90a94eaa",
@@ -118,7 +138,7 @@
       "revision": "fedf7f891ad4",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "a54f49777bb280e9f5",
@@ -138,7 +158,7 @@
       "revision": "08ad804b5100",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "f6868d68d2dd491839",
@@ -158,7 +178,7 @@
       "revision": "a9a1ab812d20",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "7dc965f37a86dc92ff",
@@ -170,15 +190,15 @@
       "country": "Australia",
       "city": "Melbourne, Victoria 3010, Australia",
       "department": "",
-      "topics": "Physics",
+      "topics": "Astrophysics",
       "summary": "Position Description We invite expressions of interest for a postdoctoral position in neutrino phenomenology at the University of Melbourne. Job description: The position will be supported by an Australian Research Council grant recently awarded to Prof Nicole Bell and Prof Matthew Dolan at the University of Melbourne, together with Partner Investigator Prof John Beacom at Ohio",
       "deadline": null,
       "start": null,
       "status": "candidate",
-      "revision": "accbf1d0cbf1",
+      "revision": "c52a9df1e66d",
       "first_seen": "2026-12-22",
-      "last_changed": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "60d77edb38c9ce04ae",
@@ -198,7 +218,7 @@
       "revision": "7b5305a6082a",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "324f914d90b522d873",
@@ -210,15 +230,15 @@
       "country": "The Republic of",
       "city": "Daejeon 34126, Korea, The Republic of",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "Physics",
       "summary": "Position Description Senior Researcher Positions in Particle Theory and Cosmology The Particle Theory and Cosmology Group (PTC) of the Center for Theoretical Physics of the Universe (CTPU) at the Institute for Basic Science (IBS) invites applications for Senior Researcher positions in Daejeon, South Korea. These postdoctoral positions are open to PhD holders, including recent g",
       "deadline": "2027-01-18",
       "start": "2027-03-01",
       "status": "candidate",
-      "revision": "5193887abeac",
+      "revision": "56df453be5cf",
       "first_seen": "2026-12-22",
-      "last_changed": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "168971bb0ec9e923be",
@@ -238,7 +258,7 @@
       "revision": "7499949de27c",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "08027f6df56fe7607f",
@@ -258,7 +278,7 @@
       "revision": "59ad25d30066",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "5cf4521673c029d260",
@@ -278,7 +298,7 @@
       "revision": "ec556127053b",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "021ff6bea730984f4a",
@@ -298,7 +318,7 @@
       "revision": "a13978a13c4c",
       "first_seen": "2026-12-21",
       "last_changed": "2026-12-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "3e7ff0b55de4ec708f",
@@ -318,7 +338,7 @@
       "revision": "a5d31d1cfafa",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "eb9af50a62a0b97549",
@@ -338,7 +358,7 @@
       "revision": "9fde1f4ba2f9",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "417df0e63c214fb55e",
@@ -358,7 +378,7 @@
       "revision": "a1e8bf0e3a6e",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "f0341186a2ed9224c8",
@@ -378,7 +398,7 @@
       "revision": "5d93d5b0e064",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "091bf5c942dc526dd8",
@@ -398,7 +418,7 @@
       "revision": "f13aed620648",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "cccd06d6f2ddbcc762",
@@ -418,7 +438,7 @@
       "revision": "90251a7871a7",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "99455cffc62c712793",
@@ -438,7 +458,7 @@
       "revision": "49eac74250be",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "4479ddbec8e8f8488f",
@@ -458,7 +478,7 @@
       "revision": "653d626d7f37",
       "first_seen": "2026-12-17",
       "last_changed": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "00e2326246cc624d2b",
@@ -478,7 +498,7 @@
       "revision": "3aba941e1de6",
       "first_seen": "2026-12-16",
       "last_changed": "2026-12-16",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "65fa3f1f5cfaecd2bc",
@@ -498,7 +518,7 @@
       "revision": "d0cf830ed09e",
       "first_seen": "2026-12-16",
       "last_changed": "2026-12-16",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "40165916f7aa613ec4",
@@ -518,7 +538,7 @@
       "revision": "d39609a70167",
       "first_seen": "2026-12-15",
       "last_changed": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "1ce783ec4168cada70",
@@ -530,15 +550,15 @@
       "country": "Russian Federation",
       "city": "Moscow, Moscow City 119991, Russian Federation",
       "department": "",
-      "topics": "Theoretical Physics",
+      "topics": "Mathematical Physics",
       "summary": "Position Description The Institute for Theoretical and Mathematical Physics (ITMP) of the M.V. Lomonosov Moscow State University (MSU) invites applications for senior researcher (professorial level) positions in Theoretical and Mathematical Physics starting in autumn 2027. The Institute for Theoretical and Mathematical Physics is a new division of the M.V. Lomonosov Moscow Stat",
       "deadline": "2027-03-01",
       "start": null,
       "status": "candidate",
-      "revision": "2095c3bf7cc1",
+      "revision": "115feec43fd7",
       "first_seen": "2026-12-15",
-      "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "0e5e052a8fcf50d3bb",
@@ -558,7 +578,7 @@
       "revision": "c3bc0778a076",
       "first_seen": "2026-12-15",
       "last_changed": "2026-12-15",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "d7ec2afaac26ff6874",
@@ -578,7 +598,7 @@
       "revision": "2d0f573e7b75",
       "first_seen": "2026-12-12",
       "last_changed": "2026-12-12",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "4fac90aedcb5e0678d",
@@ -598,7 +618,7 @@
       "revision": "073c39831ce0",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "69f39ba68a152fca22",
@@ -618,7 +638,7 @@
       "revision": "f212fe2be538",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "7a00c1c95bf05ad9ab",
@@ -638,7 +658,7 @@
       "revision": "fdd1b4e8b084",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "74382ca337aed37465",
@@ -658,7 +678,7 @@
       "revision": "96fb78f31349",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "05c54b7610d8b80cde",
@@ -678,7 +698,7 @@
       "revision": "caa4a58d1c4f",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "03465c7303aebdd96b",
@@ -698,7 +718,7 @@
       "revision": "8d77ad522aa8",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "1b091f749028fad000",
@@ -718,7 +738,7 @@
       "revision": "e44d61f847da",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "a9aec4fee71f810925",
@@ -738,7 +758,7 @@
       "revision": "08699e4a8a86",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "2354027eaf76932adf",
@@ -758,7 +778,7 @@
       "revision": "b4ae9c91a9a1",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "2b6462253e18bb808f",
@@ -778,7 +798,7 @@
       "revision": "1fe46704ee97",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "5587c2872380be7f74",
@@ -798,7 +818,7 @@
       "revision": "5569762ddedd",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "f8854edf6e83cd3d4f",
@@ -818,7 +838,7 @@
       "revision": "c4e3939fcd99",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "59f451eb4eee7b85a3",
@@ -838,7 +858,7 @@
       "revision": "4d40ec3447e9",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "45fda9859470f48f67",
@@ -858,7 +878,7 @@
       "revision": "82c615465192",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "17d43f2310f95c108d",
@@ -878,7 +898,7 @@
       "revision": "1ad831862346",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "679e644d16aec26577",
@@ -890,15 +910,15 @@
       "country": "China",
       "city": "Shanghai, Shanghai 200241, China",
       "department": "",
-      "topics": "Physics",
+      "topics": "Nuclear Physics",
       "summary": "Position Description The lattice QCD group at Shanghai Jiao Tong University (SJTU), hosted by the Particle and Nuclear Division of the Tsung-Dao Lee Institute (TDLI) [ https://tdli.sjtu.edu.cn/ ] and the School of Physics and Astronomy [ https://www.physics.sjtu.edu.cn/ ], invites applications for several postdoctoral research positions in lattice QCD and hadron structure. Appo",
       "deadline": "2027-03-25",
       "start": null,
       "status": "candidate",
-      "revision": "bb264d07c30e",
+      "revision": "09912b0bef08",
       "first_seen": "2026-12-07",
-      "last_changed": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "113af35663cf93f65b",
@@ -918,7 +938,7 @@
       "revision": "889d6398c4ad",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "1b2a1b1241f7402a63",
@@ -938,7 +958,7 @@
       "revision": "e8d7c8727868",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "9f095b13d44e816fec",
@@ -958,7 +978,7 @@
       "revision": "72f037519f2e",
       "first_seen": "2026-12-06",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "ad363e6912ce2a7c0c",
@@ -978,7 +998,7 @@
       "revision": "7526c35342a3",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "4341bfc3da1cd7289c",
@@ -998,7 +1018,7 @@
       "revision": "0dd22ef57522",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "fd82886ae01302f2e7",
@@ -1018,7 +1038,7 @@
       "revision": "a9d0cd30a2a9",
       "first_seen": "2026-12-04",
       "last_changed": "2026-12-04",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "1509be79e99e276935",
@@ -1038,7 +1058,7 @@
       "revision": "96349fd1a23e",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "2d5c006134ce9caecd",
@@ -1050,15 +1070,15 @@
       "country": "United States of America",
       "city": "Syracuse, New York 13210, United States of America",
       "department": "",
-      "topics": "Physics",
+      "topics": "Quantum Science & Engineering",
       "summary": "Position Description The Lee Lab in the Department of Physics at Syracuse University, led by Prof. Wonjae Lee, invites applications for a postdoctoral researcher to develop next-generation quantum sensing and simulation platform using novel color centers in two-dimensional materials. The successful candidate will design and build cutting-edge experiments to investigate the magn",
       "deadline": "2027-08-31",
       "start": null,
       "status": "candidate",
-      "revision": "50ddc228853e",
+      "revision": "32cb6a0c7be3",
       "first_seen": "2026-12-03",
-      "last_changed": "2026-12-23",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "d1771b98054d4b036c",
@@ -1078,7 +1098,7 @@
       "revision": "e73f688423eb",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "d4718185d3cd0ccd01",
@@ -1098,7 +1118,7 @@
       "revision": "abf06a6fcd99",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "d1ac08316430c91a08",
@@ -1118,7 +1138,7 @@
       "revision": "1d976ab53b1a",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "dcca7732dac535be2c",
@@ -1138,7 +1158,7 @@
       "revision": "f7d6c36af645",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "6ca2c38899bb9cdc4b",
@@ -1158,7 +1178,7 @@
       "revision": "6274d0dc0c6c",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "96ccc315767a5ed71d",
@@ -1178,7 +1198,7 @@
       "revision": "7f12c617f0ad",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "aaed836ba8a4791027",
@@ -1198,7 +1218,7 @@
       "revision": "7241f147131b",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "74e4a72c126e613696",
@@ -1218,7 +1238,7 @@
       "revision": "6267d3026c45",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "60c840b725106ea8b3",
@@ -1238,7 +1258,7 @@
       "revision": "0928f9c13ad8",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-19",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "5ca58d5e10ecaf74dd",
@@ -1258,7 +1278,7 @@
       "revision": "fb49fe9d323b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "cbf108bc1916c07013",
@@ -1278,7 +1298,7 @@
       "revision": "831473215eb9",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "6b2e18d3eb8fe87bc6",
@@ -1298,7 +1318,7 @@
       "revision": "7ab04b8cda5b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "c4ee0704de01efe217",
@@ -1310,35 +1330,15 @@
       "country": "Russian Federation",
       "city": "Moscow, Moscow City 119991, Russian Federation",
       "department": "",
-      "topics": "Theoretical Physics",
+      "topics": "Mathematical Physics",
       "summary": "Position Description The Institute for Theoretical and Mathematical Physics (ITMP) of the M.V. Lomonosov Moscow State University (MSU) invites applications for Postdoctoral Positions in Theoretical and Mathematical Physics starting in autumn 2027. The Institute for Theoretical and Mathematical Physics is a division of the M.V. Lomonosov Moscow State University founded in Decemb",
       "deadline": "2027-02-01",
       "start": null,
       "status": "candidate",
-      "revision": "d67bc983e8f0",
+      "revision": "e21053ef39b0",
       "first_seen": "2026-11-26",
-      "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
-    },
-    {
-      "id": "2bb67f03615611bc6e",
-      "title": "Postdoctoral Research Associate in Cosmology (Fixed Term)",
-      "institute": "University of Cambridge, Department of Applied Mathematics and Theoretical Physics",
-      "url": "https://academicjobsonline.org/ajo/jobs/33540",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United Kingdom",
-      "city": "Cambridge, Cambridgeshire CB3 0WA, United Kingdom",
-      "department": "",
-      "topics": "Physics",
-      "summary": "Position Description Applications are invited for Postdoctoral Research Associate (Grade 7) or Senior Research Associate (Grade 8) within the Stephen Hawking Centre for Theoretical Cosmology in the Department of Applied Mathematics and Theoretical Physics (DAMTP). We are seeking researchers with a strong track record in any area of theoretical cosmology. The position will be un",
-      "deadline": "2026-12-18",
-      "start": null,
-      "status": "candidate",
-      "revision": "43bd0b58173b",
-      "first_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "0fa5a672d4d4b87a63",
@@ -1358,7 +1358,7 @@
       "revision": "46ddcd0fdce4",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "fc0a3b1913c6797f59",
@@ -1378,7 +1378,7 @@
       "revision": "da8805f09d88",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "fa6ee064c3850bb18e",
@@ -1398,7 +1398,7 @@
       "revision": "ca484ba1b189",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "af01116f67908493cb",
@@ -1418,7 +1418,7 @@
       "revision": "2be5e2572b9c",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "d5bb53273bf528ce80",
@@ -1430,15 +1430,15 @@
       "country": "United States of America",
       "city": "Los Angeles, California 90095, United States of America",
       "department": "",
-      "topics": "Nuclear Theory",
+      "topics": "Particle Theory",
       "summary": "Position Description Our group in UCLA's Department of Physics and Astronomy is hiring a postdoctoral fellow in QCD theory and phenomenology . The position can start as early as spring 2027 and no later than fall 2027. We work across quantum chromodynamics (QCD), with close connections to experiments at the LHC, RHIC, and the future Electron–Ion Collider. We are also exploring",
       "deadline": "2026-12-15",
       "start": null,
       "status": "candidate",
-      "revision": "f001d291151e",
+      "revision": "232b4558ff62",
       "first_seen": "2026-11-23",
-      "last_changed": "2026-12-22",
-      "last_seen": "2026-12-23"
+      "last_changed": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     {
       "id": "8ad41fa63d339f1a6f",
@@ -1458,7 +1458,7 @@
       "revision": "745738a727fc",
       "first_seen": "2026-11-23",
       "last_changed": "2026-11-23",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "4909b5e04469c4e62c",
@@ -1478,7 +1478,7 @@
       "revision": "70653b63c128",
       "first_seen": "2026-11-21",
       "last_changed": "2026-11-21",
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-24"
     },
     {
       "id": "e0f081cbe6947c1255",
@@ -1498,6 +1498,26 @@
       "revision": "29469f0a43ee",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "2bb67f03615611bc6e",
+      "title": "Postdoctoral Research Associate in Cosmology (Fixed Term)",
+      "institute": "University of Cambridge, Department of Applied Mathematics and Theoretical Physics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33540",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United Kingdom",
+      "city": "Cambridge, Cambridgeshire CB3 0WA, United Kingdom",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Applications are invited for Postdoctoral Research Associate (Grade 7) or Senior Research Associate (Grade 8) within the Stephen Hawking Centre for Theoretical Cosmology in the Department of Applied Mathematics and Theoretical Physics (DAMTP). We are seeking researchers with a strong track record in any area of theoretical cosmology. The position will be un",
+      "deadline": "2026-12-18",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "43bd0b58173b",
+      "first_seen": "2026-11-26",
+      "last_changed": "2026-11-26",
       "last_seen": "2026-12-23"
     },
     {
@@ -3461,6 +3481,6 @@
       "last_seen": "2026-11-18"
     }
   ],
-  "candidate_count": 172,
+  "candidate_count": 173,
   "notes": "Discovery only. Follow each original posting to confirm dates, terms, eligibility and status."
 }
