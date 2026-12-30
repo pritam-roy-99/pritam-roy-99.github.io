@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:56:32+00:00",
+  "generated_at": "2026-12-30T14:13:03+00:00",
   "status": "ok",
   "source_health": [
     {
@@ -11,7 +11,7 @@
     {
       "name": "AcademicJobsOnline",
       "ok": true,
-      "detail": "9/9 category pages; 578 links; 64 postdoctoral leads; 0 detail errors"
+      "detail": "9/9 category pages; 581 links; 63 postdoctoral leads; 0 detail errors"
     },
     {
       "name": "FindAPostDoc",
@@ -20,6 +20,46 @@
     }
   ],
   "items": [
+    {
+      "id": "c0f5ff11e2d6bc436e",
+      "title": "Postdoc Position in Ultrafast and Quantum Nano-Imaging",
+      "institute": "University of Colorado, Boulder, Physics, Center for Ultrafast Nano-Optics",
+      "url": "https://academicjobsonline.org/ajo/jobs/33756",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Boulder, Colorado 80309, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description Postdoc Position Ultrafast and Quantum Nano-Imaging Postdoc position at the Center for Ultrafast Nano-Optics (Prof. Markus Raschke) at the University of Colorado in experimental ultrafast and quantum-enhanced nano-spectroscopy with research in spatially resolved imaging of elementary processes in quantum, hybrid, and molecular materials. About us: Our inter",
+      "deadline": null,
+      "start": null,
+      "status": "candidate",
+      "revision": "1160df0bb351",
+      "first_seen": "2026-12-30",
+      "last_changed": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "id": "f808a1828d7ba724dc",
+      "title": "Postdoctoral Fellow",
+      "institute": "King Fahd University of Petroleum and Minerals, Intelligent Secure Systems Center",
+      "url": "https://academicjobsonline.org/ajo/jobs/33754",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Saudi Arabia",
+      "city": "Dhahran, Eastern Province, Saudi Arabia",
+      "department": "",
+      "topics": "Computer Science and Engineering",
+      "summary": "Position Description The SPQ Research group, led by Dr. Muhamad Felemban, invites applications for postdoctoral positions in (S)ecurity, (P)rivacy, and (Q)uantum areas related, but not limited to: Post-quantum cryptography: applied cryptography, PQC design and analysis, hardware acceleration, side-channel security, and migration strategies Homomorphic encryption: protocol desig",
+      "deadline": "2027-08-31",
+      "start": null,
+      "status": "candidate",
+      "revision": "d6e7864f5fa9",
+      "first_seen": "2026-12-30",
+      "last_changed": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
     {
       "id": "40d43b47db4edf0c70",
       "title": "Postdoctoral Researchers in Synthetic Biology and Cell Engineering for Neurodegenerative Disease Research",
@@ -38,7 +78,7 @@
       "revision": "7301de03c2d7",
       "first_seen": "2026-12-29",
       "last_changed": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "efc48a3401c14df819",
@@ -58,7 +98,7 @@
       "revision": "744c5e64b410",
       "first_seen": "2026-12-29",
       "last_changed": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "b4aff2cba0e93472c7",
@@ -78,7 +118,7 @@
       "revision": "3f79b2ba3cd6",
       "first_seen": "2026-12-26",
       "last_changed": "2026-12-26",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "3b1944c32a1294cb95",
@@ -90,15 +130,15 @@
       "country": "Japan",
       "city": "Tokai village, Ibaraki 319-1106, Japan",
       "department": "",
-      "topics": "High Energy Physics",
+      "topics": "Experimental Neutrino Physics",
       "summary": "Position Description The successful candidate will conduct neutrino research using the J-PARC neutrino beam within the framework of the Grant-in-Aid for Specially Promoted Research, “Exploring New Frontiers in Neutrino Physics with Hyper-Kamiokande” (Principal Investigator: Masashi Yokoyama, the University of Tokyo; Co-Investigator: Ryosuke Akutsu, High Energy Accelerator Resea",
       "deadline": "2027-01-29",
       "start": null,
       "status": "candidate",
-      "revision": "0671e01f0d89",
+      "revision": "5cfacb6bf4b0",
       "first_seen": "2026-12-25",
-      "last_changed": "2026-12-26",
-      "last_seen": "2026-12-29"
+      "last_changed": "2026-12-30",
+      "last_seen": "2026-12-30"
     },
     {
       "id": "c30c0c93e9f463d593",
@@ -118,7 +158,7 @@
       "revision": "34315223a065",
       "first_seen": "2026-12-24",
       "last_changed": "2026-12-24",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "9731256968b3c0aeaf",
@@ -138,7 +178,7 @@
       "revision": "bd0ccb169941",
       "first_seen": "2026-12-23",
       "last_changed": "2026-12-24",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "7d97d3515e50ef2b09",
@@ -158,7 +198,7 @@
       "revision": "8b6135790f71",
       "first_seen": "2026-12-23",
       "last_changed": "2026-12-23",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "43dbd58da118b80213",
@@ -178,7 +218,7 @@
       "revision": "c7d9c5c5fb80",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "36cd41c528ad6c2e94",
@@ -198,7 +238,7 @@
       "revision": "1f65550d249a",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "c74a6803fe90a94eaa",
@@ -218,7 +258,7 @@
       "revision": "fedf7f891ad4",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "a54f49777bb280e9f5",
@@ -238,7 +278,7 @@
       "revision": "adc2f0b34188",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "f6868d68d2dd491839",
@@ -258,7 +298,7 @@
       "revision": "a9a1ab812d20",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "7dc965f37a86dc92ff",
@@ -270,15 +310,15 @@
       "country": "Australia",
       "city": "Melbourne, Victoria 3010, Australia",
       "department": "",
-      "topics": "Astrophysics",
+      "topics": "High Energy Physics",
       "summary": "Position Description We invite expressions of interest for a postdoctoral position in neutrino phenomenology at the University of Melbourne. Job description: The position will be supported by an Australian Research Council grant recently awarded to Prof Nicole Bell and Prof Matthew Dolan at the University of Melbourne, together with Partner Investigator Prof John Beacom at Ohio",
       "deadline": null,
       "start": null,
       "status": "candidate",
-      "revision": "c52a9df1e66d",
+      "revision": "bbd8b0fc91cd",
       "first_seen": "2026-12-22",
-      "last_changed": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_changed": "2026-12-30",
+      "last_seen": "2026-12-30"
     },
     {
       "id": "60d77edb38c9ce04ae",
@@ -298,7 +338,7 @@
       "revision": "7b5305a6082a",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "324f914d90b522d873",
@@ -318,7 +358,7 @@
       "revision": "56df453be5cf",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-26",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "168971bb0ec9e923be",
@@ -338,7 +378,7 @@
       "revision": "7499949de27c",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "08027f6df56fe7607f",
@@ -358,7 +398,7 @@
       "revision": "59ad25d30066",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "5cf4521673c029d260",
@@ -378,7 +418,7 @@
       "revision": "ec556127053b",
       "first_seen": "2026-12-22",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "021ff6bea730984f4a",
@@ -398,7 +438,7 @@
       "revision": "a13978a13c4c",
       "first_seen": "2026-12-21",
       "last_changed": "2026-12-21",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "3e7ff0b55de4ec708f",
@@ -418,7 +458,7 @@
       "revision": "a5d31d1cfafa",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "eb9af50a62a0b97549",
@@ -438,7 +478,7 @@
       "revision": "9fde1f4ba2f9",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "417df0e63c214fb55e",
@@ -458,7 +498,7 @@
       "revision": "a1e8bf0e3a6e",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "f0341186a2ed9224c8",
@@ -478,7 +518,7 @@
       "revision": "5d93d5b0e064",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "091bf5c942dc526dd8",
@@ -498,7 +538,7 @@
       "revision": "15dc80a12037",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-29",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "cccd06d6f2ddbcc762",
@@ -518,7 +558,7 @@
       "revision": "90251a7871a7",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "99455cffc62c712793",
@@ -538,7 +578,7 @@
       "revision": "49eac74250be",
       "first_seen": "2026-12-18",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "4479ddbec8e8f8488f",
@@ -558,7 +598,7 @@
       "revision": "653d626d7f37",
       "first_seen": "2026-12-17",
       "last_changed": "2026-12-19",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "00e2326246cc624d2b",
@@ -578,7 +618,7 @@
       "revision": "3aba941e1de6",
       "first_seen": "2026-12-16",
       "last_changed": "2026-12-16",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "65fa3f1f5cfaecd2bc",
@@ -598,7 +638,7 @@
       "revision": "d0cf830ed09e",
       "first_seen": "2026-12-16",
       "last_changed": "2026-12-16",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "40165916f7aa613ec4",
@@ -618,7 +658,7 @@
       "revision": "d39609a70167",
       "first_seen": "2026-12-15",
       "last_changed": "2026-12-15",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "1ce783ec4168cada70",
@@ -638,7 +678,7 @@
       "revision": "115feec43fd7",
       "first_seen": "2026-12-15",
       "last_changed": "2026-12-24",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "0e5e052a8fcf50d3bb",
@@ -658,7 +698,7 @@
       "revision": "c3bc0778a076",
       "first_seen": "2026-12-15",
       "last_changed": "2026-12-15",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "d7ec2afaac26ff6874",
@@ -678,7 +718,7 @@
       "revision": "2d0f573e7b75",
       "first_seen": "2026-12-12",
       "last_changed": "2026-12-12",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "4fac90aedcb5e0678d",
@@ -698,7 +738,7 @@
       "revision": "073c39831ce0",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "69f39ba68a152fca22",
@@ -718,7 +758,7 @@
       "revision": "f212fe2be538",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "7a00c1c95bf05ad9ab",
@@ -738,7 +778,7 @@
       "revision": "fdd1b4e8b084",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "74382ca337aed37465",
@@ -758,7 +798,7 @@
       "revision": "05879baddc89",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-25",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "05c54b7610d8b80cde",
@@ -778,7 +818,7 @@
       "revision": "caa4a58d1c4f",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "03465c7303aebdd96b",
@@ -798,7 +838,7 @@
       "revision": "8d77ad522aa8",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "1b091f749028fad000",
@@ -818,7 +858,7 @@
       "revision": "e44d61f847da",
       "first_seen": "2026-12-10",
       "last_changed": "2026-12-10",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "a9aec4fee71f810925",
@@ -838,7 +878,7 @@
       "revision": "08699e4a8a86",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "2354027eaf76932adf",
@@ -858,7 +898,7 @@
       "revision": "b4ae9c91a9a1",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "2b6462253e18bb808f",
@@ -878,7 +918,7 @@
       "revision": "1fe46704ee97",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "5587c2872380be7f74",
@@ -898,7 +938,7 @@
       "revision": "5569762ddedd",
       "first_seen": "2026-12-09",
       "last_changed": "2026-12-09",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "f8854edf6e83cd3d4f",
@@ -918,7 +958,7 @@
       "revision": "c4e3939fcd99",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "59f451eb4eee7b85a3",
@@ -938,7 +978,7 @@
       "revision": "4d40ec3447e9",
       "first_seen": "2026-12-08",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "45fda9859470f48f67",
@@ -958,7 +998,7 @@
       "revision": "82c615465192",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "17d43f2310f95c108d",
@@ -978,7 +1018,7 @@
       "revision": "1ad831862346",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "679e644d16aec26577",
@@ -990,15 +1030,15 @@
       "country": "China",
       "city": "Shanghai, Shanghai 200241, China",
       "department": "",
-      "topics": "Physics",
+      "topics": "Nuclear Physics",
       "summary": "Position Description The lattice QCD group at Shanghai Jiao Tong University (SJTU), hosted by the Particle and Nuclear Division of the Tsung-Dao Lee Institute (TDLI) [ https://tdli.sjtu.edu.cn/ ] and the School of Physics and Astronomy [ https://www.physics.sjtu.edu.cn/ ], invites applications for several postdoctoral research positions in lattice QCD and hadron structure. Appo",
       "deadline": "2027-03-25",
       "start": null,
       "status": "candidate",
-      "revision": "bb264d07c30e",
+      "revision": "09912b0bef08",
       "first_seen": "2026-12-07",
-      "last_changed": "2026-12-26",
-      "last_seen": "2026-12-29"
+      "last_changed": "2026-12-30",
+      "last_seen": "2026-12-30"
     },
     {
       "id": "113af35663cf93f65b",
@@ -1018,7 +1058,7 @@
       "revision": "889d6398c4ad",
       "first_seen": "2026-12-07",
       "last_changed": "2026-12-07",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "9f095b13d44e816fec",
@@ -1038,7 +1078,7 @@
       "revision": "72f037519f2e",
       "first_seen": "2026-12-06",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "ad363e6912ce2a7c0c",
@@ -1058,7 +1098,7 @@
       "revision": "7526c35342a3",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "4341bfc3da1cd7289c",
@@ -1078,7 +1118,7 @@
       "revision": "0dd22ef57522",
       "first_seen": "2026-12-05",
       "last_changed": "2026-12-05",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "fd82886ae01302f2e7",
@@ -1098,7 +1138,7 @@
       "revision": "a9d0cd30a2a9",
       "first_seen": "2026-12-04",
       "last_changed": "2026-12-04",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "1509be79e99e276935",
@@ -1118,7 +1158,7 @@
       "revision": "96349fd1a23e",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "2d5c006134ce9caecd",
@@ -1138,27 +1178,7 @@
       "revision": "50ddc228853e",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-27",
-      "last_seen": "2026-12-29"
-    },
-    {
-      "id": "d1771b98054d4b036c",
-      "title": "Postdoctoral Positions in Theoretical Particle Physics and Particle Cosmology",
-      "institute": "Technische Universität München, School of Natural Sciences, Physics Department",
-      "url": "https://academicjobsonline.org/ajo/jobs/33508",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Germany",
-      "city": "Garching, Bavaria 85748, Germany",
-      "department": "",
-      "topics": "High Energy Physics",
-      "summary": "Position Description The Theoretical High-Energy Particle Physics Group at the Physics Department of the Technical University Munich (TUM) plans to make several appointments (salary scale TvL E13) at the postdoctoral level. The appointments are usually for two years starting in the Fall of 2027. They may be extended subject to funding. We seek candidates with a strong track rec",
-      "deadline": "2027-01-07",
-      "start": null,
-      "status": "candidate",
-      "revision": "9f98f96f38b6",
-      "first_seen": "2026-12-03",
-      "last_changed": "2026-12-25",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "d4718185d3cd0ccd01",
@@ -1178,7 +1198,7 @@
       "revision": "abf06a6fcd99",
       "first_seen": "2026-12-03",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "d1ac08316430c91a08",
@@ -1198,7 +1218,7 @@
       "revision": "1d976ab53b1a",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "dcca7732dac535be2c",
@@ -1218,7 +1238,7 @@
       "revision": "f7d6c36af645",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "6ca2c38899bb9cdc4b",
@@ -1238,7 +1258,7 @@
       "revision": "6274d0dc0c6c",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "96ccc315767a5ed71d",
@@ -1258,7 +1278,7 @@
       "revision": "7f12c617f0ad",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-02",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "aaed836ba8a4791027",
@@ -1278,7 +1298,7 @@
       "revision": "7241f147131b",
       "first_seen": "2026-12-02",
       "last_changed": "2026-12-06",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "74e4a72c126e613696",
@@ -1298,7 +1318,7 @@
       "revision": "6267d3026c45",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-03",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "60c840b725106ea8b3",
@@ -1318,7 +1338,7 @@
       "revision": "0928f9c13ad8",
       "first_seen": "2026-11-28",
       "last_changed": "2026-12-19",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "5ca58d5e10ecaf74dd",
@@ -1338,7 +1358,7 @@
       "revision": "fb49fe9d323b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-11-27",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "cbf108bc1916c07013",
@@ -1358,7 +1378,7 @@
       "revision": "831473215eb9",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-08",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "6b2e18d3eb8fe87bc6",
@@ -1378,7 +1398,7 @@
       "revision": "7ab04b8cda5b",
       "first_seen": "2026-11-27",
       "last_changed": "2026-12-22",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "c4ee0704de01efe217",
@@ -1398,7 +1418,7 @@
       "revision": "e21053ef39b0",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-24",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "0fa5a672d4d4b87a63",
@@ -1418,7 +1438,7 @@
       "revision": "46ddcd0fdce4",
       "first_seen": "2026-11-26",
       "last_changed": "2026-12-18",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "fc0a3b1913c6797f59",
@@ -1438,47 +1458,7 @@
       "revision": "da8805f09d88",
       "first_seen": "2026-11-25",
       "last_changed": "2026-11-25",
-      "last_seen": "2026-12-29"
-    },
-    {
-      "id": "fa6ee064c3850bb18e",
-      "title": "Postdoctoral positions in gravitational-wave physics (GWSky ERC Synergy Grant)",
-      "institute": "SISSA, Physics Area",
-      "url": "https://academicjobsonline.org/ajo/jobs/33511",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "Italy",
-      "city": "Trieste, Friuli-Venezia Giulia 34136, Italy",
-      "department": "",
-      "topics": "Astrophysics",
-      "summary": "Position Description The gravitational-wave physics group at SISSA (Trieste, Italy) invites expressions of interest for several postdoctoral research positions in gravitational-wave theory, source modeling, and science interpretation, to start in the fall of 2027. The positions are for two years, with a possible extension conditional on satisfactory performance. Successful cand",
-      "deadline": "2026-12-31",
-      "start": null,
-      "status": "candidate",
-      "revision": "ca484ba1b189",
-      "first_seen": "2026-11-23",
-      "last_changed": "2026-11-23",
-      "last_seen": "2026-12-29"
-    },
-    {
-      "id": "af01116f67908493cb",
-      "title": "Postdoc in Strong-field QED",
-      "institute": "University of Rochester, Dept of Physics and Astronomy",
-      "url": "https://academicjobsonline.org/ajo/jobs/33510",
-      "source_name": "AcademicJobsOnline institutional postings",
-      "source_kind": "recruitment_board",
-      "country": "United States of America",
-      "city": "Rochester, New York 14627, United States of America",
-      "department": "",
-      "topics": "Physics",
-      "summary": "Position Description The Department of Physics and Astronomy of the University of Rochester and the Laboratory for Laser Energetics are seeking to hire a postdoc associate under the supervision of Professor Antonino Di Piazza. The position is funded through the NSF-GACR grant described at https://www.nsf.gov/awardsearch/showAward?AWD_ID=2409460&HistoricalAwards=false and is in",
-      "deadline": "2027-01-31",
-      "start": null,
-      "status": "candidate",
-      "revision": "2be5e2572b9c",
-      "first_seen": "2026-11-23",
-      "last_changed": "2026-11-23",
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "e0f081cbe6947c1255",
@@ -1498,6 +1478,66 @@
       "revision": "29469f0a43ee",
       "first_seen": "2026-11-18",
       "last_changed": "2026-11-18",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "id": "d1771b98054d4b036c",
+      "title": "Postdoctoral Positions in Theoretical Particle Physics and Particle Cosmology",
+      "institute": "Technische Universität München, School of Natural Sciences, Physics Department",
+      "url": "https://academicjobsonline.org/ajo/jobs/33508",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Germany",
+      "city": "Garching, Bavaria 85748, Germany",
+      "department": "",
+      "topics": "High Energy Physics",
+      "summary": "Position Description The Theoretical High-Energy Particle Physics Group at the Physics Department of the Technical University Munich (TUM) plans to make several appointments (salary scale TvL E13) at the postdoctoral level. The appointments are usually for two years starting in the Fall of 2027. They may be extended subject to funding. We seek candidates with a strong track rec",
+      "deadline": "2027-01-07",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "9f98f96f38b6",
+      "first_seen": "2026-12-03",
+      "last_changed": "2026-12-25",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "fa6ee064c3850bb18e",
+      "title": "Postdoctoral positions in gravitational-wave physics (GWSky ERC Synergy Grant)",
+      "institute": "SISSA, Physics Area",
+      "url": "https://academicjobsonline.org/ajo/jobs/33511",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "Italy",
+      "city": "Trieste, Friuli-Venezia Giulia 34136, Italy",
+      "department": "",
+      "topics": "Astrophysics",
+      "summary": "Position Description The gravitational-wave physics group at SISSA (Trieste, Italy) invites expressions of interest for several postdoctoral research positions in gravitational-wave theory, source modeling, and science interpretation, to start in the fall of 2027. The positions are for two years, with a possible extension conditional on satisfactory performance. Successful cand",
+      "deadline": "2026-12-31",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "ca484ba1b189",
+      "first_seen": "2026-11-23",
+      "last_changed": "2026-11-23",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "af01116f67908493cb",
+      "title": "Postdoc in Strong-field QED",
+      "institute": "University of Rochester, Dept of Physics and Astronomy",
+      "url": "https://academicjobsonline.org/ajo/jobs/33510",
+      "source_name": "AcademicJobsOnline institutional postings",
+      "source_kind": "recruitment_board",
+      "country": "United States of America",
+      "city": "Rochester, New York 14627, United States of America",
+      "department": "",
+      "topics": "Physics",
+      "summary": "Position Description The Department of Physics and Astronomy of the University of Rochester and the Laboratory for Laser Energetics are seeking to hire a postdoc associate under the supervision of Professor Antonino Di Piazza. The position is funded through the NSF-GACR grant described at https://www.nsf.gov/awardsearch/showAward?AWD_ID=2409460&HistoricalAwards=false and is in",
+      "deadline": "2027-01-31",
+      "start": null,
+      "status": "not_seen_this_scan",
+      "revision": "2be5e2572b9c",
+      "first_seen": "2026-11-23",
+      "last_changed": "2026-11-23",
       "last_seen": "2026-12-29"
     },
     {
@@ -3561,6 +3601,6 @@
       "last_seen": "2026-11-18"
     }
   ],
-  "candidate_count": 177,
+  "candidate_count": 179,
   "notes": "Discovery only. Follow each original posting to confirm dates, terms, eligibility and status."
 }
